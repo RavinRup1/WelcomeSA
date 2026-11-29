@@ -1,41 +1,26 @@
 {
-  "generated_at": "2026-11-27T19:35:54.628740+02:00",
+  "generated_at": "2026-11-29T18:27:21.210126+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Beyond the walls: Long Street gallery reimagines the art experience",
-      "summary": "Cape Town's Signature Art Gallery is reimagining the art experience on Long Street. It combines visual art with live music, fashion, and design, creating opportunities for artists.",
-      "angle": "This initiative fosters artistic growth and provides new platforms for creators.",
+      "title": "Blitzboks set the stage by holding off late French fightback to claim Dubai 7s bronze",
+      "summary": "The Blitzboks secured the bronze medal at the Dubai Sevens. They achieved this by defeating France 19-14, successfully holding off a late comeback attempt.",
+      "angle": "This victory represents a commendable achievement for the South African team on the international stage.",
       "source": "IOL",
-      "url": "https://iol.co.za/capeargus/lifestyle/2026-11-27-beyond-the-walls-long-street-gallery-reimagines-the-art-experience/",
-      "published": "Fri, 27 Nov 2026 17:00:00 GMT"
+      "url": "https://iol.co.za/sport/rugby/2026-11-29-blitzboks-set-the-stage-by-holding-off-late-french-fightback-to-claim-dubai-7s-bronze/",
+      "published": "Sun, 29 Nov 2026 16:15:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Thomas Ramos back as France unleash all Bordeaux front row t",
+      "title": "Chinaâs 15th Five-Year Plan puts party governance at the c",
       "source": "IOL",
-      "reason": "short"
+      "reason": "The story's primary focus is on China's internal governance plan, not South African national progress, and it is not pri"
     },
     {
-      "title": "Herman Mashaba returns as Johannesburg Mayor after defeating",
+      "title": "Men urged to challenge toxic masculinity at International Me",
       "source": "IOL",
-      "reason": "Not positive"
-    },
-    {
-      "title": "ActionSA's 100 Homes campaign challenged by Western Cape soc",
-      "source": "IOL",
-      "reason": "short"
-    },
-    {
-      "title": "WATCH | MotoGP champion Marc Marquez announces retirement wi",
-      "source": "IOL",
-      "reason": "Not about SA."
-    },
-    {
-      "title": "Springboks vs France: Five key battles that could decide Nat",
-      "source": "IOL",
-      "reason": "None."
+      "reason": "rejected"
     }
   ],
   "feeds": [
