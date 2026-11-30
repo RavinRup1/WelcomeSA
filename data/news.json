@@ -1,24 +1,47 @@
 {
-  "generated_at": "2026-11-29T18:27:21.210126+02:00",
+  "generated_at": "2026-11-30T22:26:48.379365+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Blitzboks set the stage by holding off late French fightback to claim Dubai 7s bronze",
-      "summary": "The Blitzboks secured the bronze medal at the Dubai Sevens. They achieved this by defeating France 19-14, successfully holding off a late comeback attempt.",
-      "angle": "This victory represents a commendable achievement for the South African team on the international stage.",
+      "title": "Western Cape education ordered to reinstate principal Wesley Neumann as R2.5m backpay remains outstanding",
+      "summary": "The Labour Court in Cape Town has ordered the Western Cape Department of Education to reinstate Wesley Neumann as principal at Heathfield High School. This decision marks a significant step towards his return to leadership, with further proceedings regarding backpay awaiting an appeal.",
+      "angle": "This ruling represents progress in upholding fair employment practices within the education sector.",
       "source": "IOL",
-      "url": "https://iol.co.za/sport/rugby/2026-11-29-blitzboks-set-the-stage-by-holding-off-late-french-fightback-to-claim-dubai-7s-bronze/",
-      "published": "Sun, 29 Nov 2026 16:15:00 GMT"
+      "url": "https://iol.co.za/news/crime-and-courts/2026-11-30-western-cape-education-ordered-to-reinstate-principal-wesley-neumann-as-r25m-backpay-remains-outstanding/",
+      "published": "Mon, 30 Nov 2026 17:27:41 GMT"
+    },
+    {
+      "title": "Love Langada: Durban Mealie Cake",
+      "summary": "Yudhika Sujanani's Durban Mealie Cake offers a delightful culinary experience. It is presented as a warm, buttery treat, enhanced with a touch of gold leaf for an elegant touch.",
+      "angle": "This celebrates South African culinary creativity and local traditions.",
+      "source": "IOL",
+      "url": "https://iol.co.za/sunday-tribune/lifestyle/2026-11-30-love-langada-durban-mealie-cake/",
+      "published": "Mon, 30 Nov 2026 17:05:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Chinaâs 15th Five-Year Plan puts party governance at the c",
+      "title": "Suspect arrested over fatal shooting of Belhar police consta",
       "source": "IOL",
-      "reason": "The story's primary focus is on China's internal governance plan, not South African national progress, and it is not pri"
+      "reason": "positive and accurate are not true"
     },
     {
-      "title": "Men urged to challenge toxic masculinity at International Me",
+      "title": "Two Ruyterwacht families reinstated after court grants evict",
+      "source": "IOL",
+      "reason": "rejected"
+    },
+    {
+      "title": "Two men appear in court over alleged bribe to protect uMngen",
+      "source": "IOL",
+      "reason": "positive is false"
+    },
+    {
+      "title": "'They called me a gold digger. I became a goal digger'",
+      "source": "IOL",
+      "reason": "short"
+    },
+    {
+      "title": "Bo-Kaap residents call for tourism restrictions as congestio",
       "source": "IOL",
       "reason": "rejected"
     }
