@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-11-30T22:26:48.379365+02:00",
+  "generated_at": "2026-12-02T06:47:04.725438+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Western Cape education ordered to reinstate principal Wesley Neumann as R2.5m backpay remains outstanding",
-      "summary": "The Labour Court in Cape Town has ordered the Western Cape Department of Education to reinstate Wesley Neumann as principal at Heathfield High School. This decision marks a significant step towards his return to leadership, with further proceedings regarding backpay awaiting an appeal.",
-      "angle": "This ruling represents progress in upholding fair employment practices within the education sector.",
+      "title": "Five takeaways as ruthless Proteas brush Bangladesh aside in series opener",
+      "summary": "The Proteas delivered a stellar performance against Bangladesh at Buffalo Park to secure a commanding victory in the series opener. Outstanding contributions from Duan Jansen with the ball and an explosive opening partnership by Quinton de Kock and Lhuan-dre Pretorius drove the team to success.",
+      "angle": "This brilliant team effort showcases the exceptional talent and winning momentum of our national cricket squad.",
       "source": "IOL",
-      "url": "https://iol.co.za/news/crime-and-courts/2026-11-30-western-cape-education-ordered-to-reinstate-principal-wesley-neumann-as-r25m-backpay-remains-outstanding/",
-      "published": "Mon, 30 Nov 2026 17:27:41 GMT"
+      "url": "https://iol.co.za/sport/cricket/proteas/2026-12-02-five-takeaways-as-ruthless-proteas-brush-bangladesh-aside-in-series-opener/",
+      "published": "Wed, 02 Dec 2026 04:30:00 GMT"
     },
     {
-      "title": "Love Langada: Durban Mealie Cake",
-      "summary": "Yudhika Sujanani's Durban Mealie Cake offers a delightful culinary experience. It is presented as a warm, buttery treat, enhanced with a touch of gold leaf for an elegant touch.",
-      "angle": "This celebrates South African culinary creativity and local traditions.",
+      "title": "Todayâs weather: Severe thunderstorms, flooding and extreme heat to hit parts of SA",
+      "summary": "The South African Weather Service has shared important updates regarding expected weather conditions across several provinces. Communities are encouraged to stay informed and prepared as the country navigates these natural events.",
+      "angle": "Staying informed and prepared helps communities look out for one another during changing weather conditions.",
       "source": "IOL",
-      "url": "https://iol.co.za/sunday-tribune/lifestyle/2026-11-30-love-langada-durban-mealie-cake/",
-      "published": "Mon, 30 Nov 2026 17:05:00 GMT"
+      "url": "https://iol.co.za/news/weather/2026-12-02-todays-weather-severe-thunderstorms-flooding-and-extreme-heat-to-hit-parts-of-sa/",
+      "published": "Wed, 02 Dec 2026 04:17:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Suspect arrested over fatal shooting of Belhar police consta",
+      "title": "Mbeki is right about the ANCâs decline, but Ramaphosaâs ",
       "source": "IOL",
-      "reason": "positive and accurate are not true"
+      "reason": "The critic marked 'positive' and 'accurate' as false."
     },
     {
-      "title": "Two Ruyterwacht families reinstated after court grants evict",
+      "title": "Durban police release photo in Galaxy Bar murder probe",
       "source": "IOL",
-      "reason": "rejected"
+      "reason": "Not positive."
     },
     {
-      "title": "Two men appear in court over alleged bribe to protect uMngen",
+      "title": "Father wins court battle to relocate autistic daughter to Pu",
       "source": "IOL",
-      "reason": "positive is false"
+      "reason": "The positive criterion is false."
     },
     {
-      "title": "'They called me a gold digger. I became a goal digger'",
+      "title": "Investing legend Warren Buffett dead at 96",
       "source": "IOL",
-      "reason": "short"
+      "reason": "The claim is false, as Warren Buffett's age and vital status are incorrect."
     },
     {
-      "title": "Bo-Kaap residents call for tourism restrictions as congestio",
+      "title": "Horoscope: What the end of 2026 holds for your zodiac sign",
       "source": "IOL",
-      "reason": "rejected"
+      "reason": "Not about Saudi Arabia"
     }
   ],
   "feeds": [
