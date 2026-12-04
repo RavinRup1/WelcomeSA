@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:43:51.052924+02:00",
+  "generated_at": "2026-12-04T08:23:27.559100+02:00",
   "events": [],
   "dropped": [
     {
@@ -8,7 +8,17 @@
       "reason": "gate0: not confirmed KZN"
     },
     {
+      "name": "Sunbet Beach Party with Scorpion Kings at Nedbank Golf Challenge",
+      "source": "Ticketpro festivals",
+      "reason": "gate0: not confirmed KZN"
+    },
+    {
       "name": "Loftus Season Ticket 2026/27",
+      "source": "Ticketpro concerts",
+      "reason": "gate0: not confirmed KZN"
+    },
+    {
+      "name": "Sunbet Beach Party with Scorpion Kings at Nedbank Golf Challenge",
       "source": "Ticketpro concerts",
       "reason": "gate0: not confirmed KZN"
     }
@@ -18,7 +28,7 @@
       "name": "Ticketpro festivals",
       "url": "https://www.ticketpro.co.za/categories/festivals",
       "ok": true,
-      "events_found": 1,
+      "events_found": 2,
       "note": "",
       "http": 200,
       "debug_links": [
@@ -46,7 +56,7 @@
       "name": "Ticketpro concerts",
       "url": "https://www.ticketpro.co.za/categories/concerts",
       "ok": true,
-      "events_found": 1,
+      "events_found": 2,
       "note": "",
       "http": 200,
       "debug_links": [
@@ -121,9 +131,9 @@
         "https://webtickets.co.za/eventmanager/Profiles.aspx",
         "https://webtickets.co.za/v2/MyEventPasses.aspx",
         "https://webtickets.co.za/v2/MyWebTickets.aspx",
-        "https://webtickets.co.za/v2/event.aspx?itemid=1586517684",
         "https://webtickets.co.za/v2/event.aspx?itemid=1603183949",
-        "https://webtickets.co.za/v2/event.aspx?itemid=1602798333"
+        "https://webtickets.co.za/v2/event.aspx?itemid=1602798333",
+        "https://webtickets.co.za/v2/event.aspx?itemid=1602039295"
       ],
       "debug_href_sample": [
         "apple-touch-icon.png",

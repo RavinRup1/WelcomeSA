@@ -1,49 +1,62 @@
 {
-  "generated_at": "2026-12-02T06:47:04.725438+02:00",
+  "generated_at": "2026-12-04T08:26:56.631572+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Five takeaways as ruthless Proteas brush Bangladesh aside in series opener",
-      "summary": "The Proteas delivered a stellar performance against Bangladesh at Buffalo Park to secure a commanding victory in the series opener. Outstanding contributions from Duan Jansen with the ball and an explosive opening partnership by Quinton de Kock and Lhuan-dre Pretorius drove the team to success.",
-      "angle": "This brilliant team effort showcases the exceptional talent and winning momentum of our national cricket squad.",
+      "title": "Five tips for shopping safely on small websites",
+      "summary": "South Africans preparing for festive season shopping are being equipped with helpful tips to navigate small websites safely. These five cybersecurity habits help protect personal and banking information from online scams.",
+      "angle": "This is progress because it empowers consumers with practical knowledge to shop online securely and protect their hard-earned money.",
       "source": "IOL",
-      "url": "https://iol.co.za/sport/cricket/proteas/2026-12-02-five-takeaways-as-ruthless-proteas-brush-bangladesh-aside-in-series-opener/",
-      "published": "Wed, 02 Dec 2026 04:30:00 GMT"
+      "url": "https://iol.co.za/lifestyle/shopping/2026-12-04-five-tips-for-shopping-safely-on-small-websites/",
+      "published": "Fri, 04 Dec 2026 06:06:53 GMT"
     },
     {
-      "title": "Todayâs weather: Severe thunderstorms, flooding and extreme heat to hit parts of SA",
-      "summary": "The South African Weather Service has shared important updates regarding expected weather conditions across several provinces. Communities are encouraged to stay informed and prepared as the country navigates these natural events.",
-      "angle": "Staying informed and prepared helps communities look out for one another during changing weather conditions.",
+      "title": "Inanda-born designer wins Best International Designer at Seychelles Fashion Week",
+      "summary": "Muzi Mlambo, the founder of the Durban label MITA-N Dezynz, has won the Best International Designer award at the ninth Seychelles Fashion Week. The Inanda-born designer earned the prestigious title after showcasing a stunning bird and feather inspired collection.",
+      "angle": "This achievement highlights South African creative talent shining brightly on the international stage.",
       "source": "IOL",
-      "url": "https://iol.co.za/news/weather/2026-12-02-todays-weather-severe-thunderstorms-flooding-and-extreme-heat-to-hit-parts-of-sa/",
-      "published": "Wed, 02 Dec 2026 04:17:00 GMT"
+      "url": "https://iol.co.za/dailynews/news/2026-12-04-inanda-born-designer-wins-best-international-designer-at-seychelles-fashion-week/",
+      "published": "Fri, 04 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "title": "Durbanâs Erin Lazarus wins two medals at Blackball World Championships",
+      "summary": "Durban resident Erin Lazarus represented South Africa with pride at the 2026 WPA Blackball World Championships in London. She helped the national ladies team secure a silver medal and also claimed a bronze medal alongside her doubles partner.",
+      "angle": "This achievement highlights South African talent shining and succeeding on the international sporting stage.",
+      "source": "IOL",
+      "url": "https://iol.co.za/thepost/news/2026-12-04-durbans-erin-lazarus-wins-two-medals-at-blackball-world-championships/",
+      "published": "Fri, 04 Dec 2026 06:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Mbeki is right about the ANCâs decline, but Ramaphosaâs ",
+      "title": "Families fear unaccounted-for remains may be among 122 bodie",
       "source": "IOL",
-      "reason": "The critic marked 'positive' and 'accurate' as false."
+      "reason": "The critic's evaluation indicates that 'positive' and 'accurate' are not true."
     },
     {
-      "title": "Durban police release photo in Galaxy Bar murder probe",
+      "title": "Forensic report flags alleged financial misconduct at Zimbal",
       "source": "IOL",
-      "reason": "Not positive."
+      "reason": "The story is not positive, failing the requirement for positive content."
     },
     {
-      "title": "Father wins court battle to relocate autistic daughter to Pu",
+      "title": "RAF ordered to pay boy R5.2m after brain injury affects futu",
       "source": "IOL",
-      "reason": "The positive criterion is false."
+      "reason": "The story is not positive."
     },
     {
-      "title": "Investing legend Warren Buffett dead at 96",
+      "title": "Todayâs weather: Warm, windy and stormy conditions expecte",
       "source": "IOL",
-      "reason": "The claim is false, as Warren Buffett's age and vital status are incorrect."
+      "reason": "The critic marked positive and accurate as false."
     },
     {
-      "title": "Horoscope: What the end of 2026 holds for your zodiac sign",
+      "title": "Makgoba wades into row over St Georgeâs Cathedral Palestin",
       "source": "IOL",
-      "reason": "Not about Saudi Arabia"
+      "reason": "The critic marked 'positive' as false, failing the requirement for positive AND about_sa AND accurate."
+    },
+    {
+      "title": "El NiÃ±o explained: What it means for South Africaâs weath",
+      "source": "IOL",
+      "reason": "The story failed the positive news criteria as it discusses negative weather and agricultural impacts."
     }
   ],
   "feeds": [
