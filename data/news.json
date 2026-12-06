@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-04T08:26:56.631572+02:00",
+  "generated_at": "2026-12-06T13:03:02.601242+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Five tips for shopping safely on small websites",
-      "summary": "South Africans preparing for festive season shopping are being equipped with helpful tips to navigate small websites safely. These five cybersecurity habits help protect personal and banking information from online scams.",
-      "angle": "This is progress because it empowers consumers with practical knowledge to shop online securely and protect their hard-earned money.",
+      "title": "Mlindo The Vocalist reflects on the price of fame and finding himself again with âInhlawuloâ",
+      "summary": "South African musician Mlindo The Vocalist has returned with a new album titled Inhlawulo, featuring collaborations with Sboniso Mbhele, Mnqobi Yazo, and Leverage_A1. The project reflects his personal journey of navigating the music industry and finding himself again since his 2018 breakthrough.",
+      "angle": "This is good news because a talented local artist is sharing his growth and new music with the nation.",
       "source": "IOL",
-      "url": "https://iol.co.za/lifestyle/shopping/2026-12-04-five-tips-for-shopping-safely-on-small-websites/",
-      "published": "Fri, 04 Dec 2026 06:06:53 GMT"
+      "url": "https://iol.co.za/entertainment/music/2026-12-06-mlindo-the-vocalist-reflects-on-the-price-of-fame-and-finding-himself-again-with-inhlawulo/",
+      "published": "Sun, 06 Dec 2026 11:00:00 GMT"
     },
     {
-      "title": "Inanda-born designer wins Best International Designer at Seychelles Fashion Week",
-      "summary": "Muzi Mlambo, the founder of the Durban label MITA-N Dezynz, has won the Best International Designer award at the ninth Seychelles Fashion Week. The Inanda-born designer earned the prestigious title after showcasing a stunning bird and feather inspired collection.",
-      "angle": "This achievement highlights South African creative talent shining brightly on the international stage.",
+      "title": "From playing pool with her father to world-championship success: Erin Lazarusâ journey",
+      "summary": "Durban's Erin Lazarus achieved remarkable success at the 2026 WPA Blackball World Championships in London. She helped the South African ladies team win silver and also claimed a bronze medal in the doubles event.",
+      "angle": "This is a proud moment of national progress as South African athletes shine on the international sports stage.",
       "source": "IOL",
-      "url": "https://iol.co.za/dailynews/news/2026-12-04-inanda-born-designer-wins-best-international-designer-at-seychelles-fashion-week/",
-      "published": "Fri, 04 Dec 2026 06:00:00 GMT"
+      "url": "https://iol.co.za/thepost/news/2026-12-06-from-playing-pool-with-her-father-to-world-championship-success-erin-lazarus-journey/",
+      "published": "Sun, 06 Dec 2026 11:00:00 GMT"
     },
     {
-      "title": "Durbanâs Erin Lazarus wins two medals at Blackball World Championships",
-      "summary": "Durban resident Erin Lazarus represented South Africa with pride at the 2026 WPA Blackball World Championships in London. She helped the national ladies team secure a silver medal and also claimed a bronze medal alongside her doubles partner.",
-      "angle": "This achievement highlights South African talent shining and succeeding on the international sporting stage.",
+      "title": "From Cinderella to Beauty and the Beast: Meet the Phoenix costume designer behind decades of stage magic",
+      "summary": "Shanthi Naidoo from Phoenix has spent decades bringing theatrical characters to life through her remarkable costume designs. Her impressive portfolio includes beloved stage productions such as Cinderella, My Fair Lady, and Beauty and the Beast.",
+      "angle": "This is a celebration of local talent and long-standing dedication to the South African arts and theatre community.",
       "source": "IOL",
-      "url": "https://iol.co.za/thepost/news/2026-12-04-durbans-erin-lazarus-wins-two-medals-at-blackball-world-championships/",
-      "published": "Fri, 04 Dec 2026 06:00:00 GMT"
+      "url": "https://iol.co.za/thepost/news/2026-12-06-from-cinderella-to-beauty-and-the-beast-meet-the-phoenix-costume-designer-behind-decades-of-stage-magic/",
+      "published": "Sun, 06 Dec 2026 10:45:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Families fear unaccounted-for remains may be among 122 bodie",
+      "title": "South Africa water restrictions: rules, fines and affected c",
       "source": "IOL",
-      "reason": "The critic's evaluation indicates that 'positive' and 'accurate' are not true."
+      "reason": "The critic evaluation indicates that positive is false and accurate is false."
     },
     {
-      "title": "Forensic report flags alleged financial misconduct at Zimbal",
+      "title": "Driving licence printer tender still under evaluation, Creec",
       "source": "IOL",
-      "reason": "The story is not positive, failing the requirement for positive content."
+      "reason": "The critic's evaluation indicates that 'positive' and 'accurate' are false, which triggers the DROP condition."
     },
     {
-      "title": "RAF ordered to pay boy R5.2m after brain injury affects futu",
+      "title": "Wesley Neumann returns as Heathfield High principal after La",
       "source": "IOL",
-      "reason": "The story is not positive."
+      "reason": "The accurate criteria is false."
     },
     {
-      "title": "Todayâs weather: Warm, windy and stormy conditions expecte",
+      "title": "Why having a living will may not be enough to protect your m",
       "source": "IOL",
-      "reason": "The critic marked positive and accurate as false."
+      "reason": "The positive flag is false, which does not meet the requirement for serving."
     },
     {
-      "title": "Makgoba wades into row over St Georgeâs Cathedral Palestin",
+      "title": "WATCH: eThekwini probes causes of high E. coli levels as bea",
       "source": "IOL",
-      "reason": "The critic marked 'positive' as false, failing the requirement for positive AND about_sa AND accurate."
+      "reason": "The positive criterion is false."
     },
     {
-      "title": "El NiÃ±o explained: What it means for South Africaâs weath",
+      "title": "Man arrested at Bondi beach as community gathers to remember",
       "source": "IOL",
-      "reason": "The story failed the positive news criteria as it discusses negative weather and agricultural impacts."
+      "reason": "The critic marked positive and about_sa as false, which means the required conditions for SERVE are not met."
     }
   ],
   "feeds": [
