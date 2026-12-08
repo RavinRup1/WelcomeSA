@@ -1,62 +1,54 @@
 {
-  "generated_at": "2026-12-06T13:03:02.601242+02:00",
+  "generated_at": "2026-12-08T13:24:34.000449+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Mlindo The Vocalist reflects on the price of fame and finding himself again with âInhlawuloâ",
-      "summary": "South African musician Mlindo The Vocalist has returned with a new album titled Inhlawulo, featuring collaborations with Sboniso Mbhele, Mnqobi Yazo, and Leverage_A1. The project reflects his personal journey of navigating the music industry and finding himself again since his 2018 breakthrough.",
-      "angle": "This is good news because a talented local artist is sharing his growth and new music with the nation.",
+      "title": "Prevention is not a wellness extra: Why South African employers must rethink health cover",
+      "summary": "South African employers are being encouraged to integrate preventative screening and primary care directly into their employee benefit designs. This shift ensures that health cover moves beyond basic wellness extras to better support the workforce.",
+      "angle": "This is good news because it promotes proactive healthcare management and improves the overall well-being of employees across the nation.",
       "source": "IOL",
-      "url": "https://iol.co.za/entertainment/music/2026-12-06-mlindo-the-vocalist-reflects-on-the-price-of-fame-and-finding-himself-again-with-inhlawulo/",
-      "published": "Sun, 06 Dec 2026 11:00:00 GMT"
+      "url": "https://iol.co.za/news/opinion/2026-12-08-prevention-is-not-a-wellness-extra-why-south-african-employers-must-rethink-health-cover/",
+      "published": "Tue, 08 Dec 2026 11:17:00 GMT"
     },
     {
-      "title": "From playing pool with her father to world-championship success: Erin Lazarusâ journey",
-      "summary": "Durban's Erin Lazarus achieved remarkable success at the 2026 WPA Blackball World Championships in London. She helped the South African ladies team win silver and also claimed a bronze medal in the doubles event.",
-      "angle": "This is a proud moment of national progress as South African athletes shine on the international sports stage.",
+      "title": "Former ANC councillor wins hearts with humour after election loss",
+      "summary": "Former eThekwini councillor Ntandoyenkosi Khuzwayo responded to his recent election defeat with lighthearted and self-effacing humour. He is now preparing to begin legal articles while using his social media platform to educate the public about local government.",
+      "angle": "It is inspiring to see a leader turn a personal setback into an opportunity for community education and personal growth.",
       "source": "IOL",
-      "url": "https://iol.co.za/thepost/news/2026-12-06-from-playing-pool-with-her-father-to-world-championship-success-erin-lazarus-journey/",
-      "published": "Sun, 06 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "title": "From Cinderella to Beauty and the Beast: Meet the Phoenix costume designer behind decades of stage magic",
-      "summary": "Shanthi Naidoo from Phoenix has spent decades bringing theatrical characters to life through her remarkable costume designs. Her impressive portfolio includes beloved stage productions such as Cinderella, My Fair Lady, and Beauty and the Beast.",
-      "angle": "This is a celebration of local talent and long-standing dedication to the South African arts and theatre community.",
-      "source": "IOL",
-      "url": "https://iol.co.za/thepost/news/2026-12-06-from-cinderella-to-beauty-and-the-beast-meet-the-phoenix-costume-designer-behind-decades-of-stage-magic/",
-      "published": "Sun, 06 Dec 2026 10:45:00 GMT"
+      "url": "https://iol.co.za/sunday-tribune/news/2026-12-08-former-anc-councillor-wins-hearts-with-humour-after-election-loss/",
+      "published": "Tue, 08 Dec 2026 11:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "South Africa water restrictions: rules, fines and affected c",
+      "title": "âToday we are all going to dieâ: Man gets life for murde",
       "source": "IOL",
-      "reason": "The critic evaluation indicates that positive is false and accurate is false."
+      "reason": "This story is about a violent crime and tragedy, failing the positive news requirement."
     },
     {
-      "title": "Driving licence printer tender still under evaluation, Creec",
+      "title": "R514m chemicals allegedly linked to Mandrax production sieze",
       "source": "IOL",
-      "reason": "The critic's evaluation indicates that 'positive' and 'accurate' are false, which triggers the DROP condition."
+      "reason": "The story is not positive as required by the criteria."
     },
     {
-      "title": "Wesley Neumann returns as Heathfield High principal after La",
+      "title": "Tshwane Flying Squad arrests two suspects after alleged R200",
       "source": "IOL",
-      "reason": "The accurate criteria is false."
+      "reason": "The critic marked 'positive' as false, which does not meet the requirements to SERVE."
     },
     {
-      "title": "Why having a living will may not be enough to protect your m",
+      "title": "Pakistan launches deadly attack on Afghanistan border site",
       "source": "IOL",
-      "reason": "The positive flag is false, which does not meet the requirement for serving."
+      "reason": "The critic marked positive and about_sa as false, which does not meet the requirements to SERVE."
     },
     {
-      "title": "WATCH: eThekwini probes causes of high E. coli levels as bea",
+      "title": "Thando Mngomeni: Remembering the former Bafana Bafana midfie",
       "source": "IOL",
-      "reason": "The positive criterion is false."
+      "reason": "The story is an obituary, so positive is false."
     },
     {
-      "title": "Man arrested at Bondi beach as community gathers to remember",
+      "title": "WATCH: 13 arrested and 10 spaza shops closed during eThekwin",
       "source": "IOL",
-      "reason": "The critic marked positive and about_sa as false, which means the required conditions for SERVE are not met."
+      "reason": "The content is not explicitly about South Australia (about_sa is false)."
     }
   ],
   "feeds": [

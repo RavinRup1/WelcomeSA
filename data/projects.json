@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-07T16:17:00.858676+02:00",
+  "generated_at": "2026-12-08T13:26:01.931809+02:00",
   "note": "Statuses as per latest available sources; Ravin can extend data/projects_seed.json anytime.",
   "projects": [
     {
@@ -8,6 +8,9 @@
       "sector": "Water",
       "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Katse_dam_intake_tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "source_url": "https://en.wikipedia.org/wiki/Lesotho_Highlands_Water_Project",
+      "what": "The Lesotho Highlands Water Project is an ongoing water supply and hydropower initiative comprising a system of large dams and tunnels that delivers water to South Africa's Vaal River System.",
+      "why": "It matters for South Africa because it supplies water to the Vaal River System through a bilateral partnership with Lesotho.",
+      "status": "status not stated in source",
       "lat": null,
       "lng": null
     },
@@ -51,6 +54,9 @@
       "sector": "Rail",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Gautrain...%2C_O_R_Tambo_Intl_Airport_South_Africa.jpg/960px-Gautrain...%2C_O_R_Tambo_Intl_Airport_South_Africa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "source_url": "https://en.wikipedia.org/wiki/Gautrain",
+      "what": "The Gautrain is an 80-kilometre higher-speed express commuter rail system with 10 stations linking Johannesburg, Pretoria, Kempton Park, and O. R. Tambo International Airport, supported by buses, shuttles, and midibus services.",
+      "why": "It matters for South Africa by providing rapid rail travel, such as a 15-minute journey between Sandton and O. R. Tambo International Airport and a 35-minute trip between Pretoria station and Park Station in Johannesburg.",
+      "status": "status not stated in source",
       "lat": null,
       "lng": null
     },
