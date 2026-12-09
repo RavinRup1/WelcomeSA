@@ -1,54 +1,41 @@
 {
-  "generated_at": "2026-12-08T13:24:34.000449+02:00",
+  "generated_at": "2026-12-10T00:59:23.551084+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Prevention is not a wellness extra: Why South African employers must rethink health cover",
-      "summary": "South African employers are being encouraged to integrate preventative screening and primary care directly into their employee benefit designs. This shift ensures that health cover moves beyond basic wellness extras to better support the workforce.",
-      "angle": "This is good news because it promotes proactive healthcare management and improves the overall well-being of employees across the nation.",
+      "title": "Radiopane ready to fire Orlando Pirates to Carling Knockout title defence against Chiefs",
+      "summary": "Injury-free striker Boitumelo Radiopane is ready to carry his strong momentum into the upcoming match for Orlando Pirates. He is putting team success first as the squad prepares to defend their Carling Knockout crown against arch-rivals Kaizer Chiefs on Saturday.",
+      "angle": "It is wonderful to see a talented local sportsman overcome injury challenges and focus on teamwork ahead of such an exciting national fixture.",
       "source": "IOL",
-      "url": "https://iol.co.za/news/opinion/2026-12-08-prevention-is-not-a-wellness-extra-why-south-african-employers-must-rethink-health-cover/",
-      "published": "Tue, 08 Dec 2026 11:17:00 GMT"
-    },
-    {
-      "title": "Former ANC councillor wins hearts with humour after election loss",
-      "summary": "Former eThekwini councillor Ntandoyenkosi Khuzwayo responded to his recent election defeat with lighthearted and self-effacing humour. He is now preparing to begin legal articles while using his social media platform to educate the public about local government.",
-      "angle": "It is inspiring to see a leader turn a personal setback into an opportunity for community education and personal growth.",
-      "source": "IOL",
-      "url": "https://iol.co.za/sunday-tribune/news/2026-12-08-former-anc-councillor-wins-hearts-with-humour-after-election-loss/",
-      "published": "Tue, 08 Dec 2026 11:00:00 GMT"
+      "url": "https://iol.co.za/sport/soccer/psl/2026-12-09-radiopane-ready-to-fire-orlando-pirates-to-carling-knockout-title-defence-against-chiefs/",
+      "published": "Wed, 09 Dec 2026 17:15:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "âToday we are all going to dieâ: Man gets life for murde",
+      "title": "Calls grow for Anti-Gang Unit action after Hanover Park shoo",
       "source": "IOL",
-      "reason": "This story is about a violent crime and tragedy, failing the positive news requirement."
+      "reason": "The critic verdict is FAIL because positive is false."
     },
     {
-      "title": "R514m chemicals allegedly linked to Mandrax production sieze",
+      "title": "Sports broadcaster Neil Andrews in stable but critical condi",
       "source": "IOL",
-      "reason": "The story is not positive as required by the criteria."
+      "reason": "The positive criterion is false."
     },
     {
-      "title": "Tshwane Flying Squad arrests two suspects after alleged R200",
+      "title": "Groups call on Cape Town Holocaust Centre to acknowledge Gaz",
       "source": "IOL",
-      "reason": "The critic marked 'positive' as false, which does not meet the requirements to SERVE."
+      "reason": "The critic marked positive as false, which fails the requirement for SERVE."
     },
     {
-      "title": "Pakistan launches deadly attack on Afghanistan border site",
+      "title": "Pakistani man loses bid to retain US residency after failing",
       "source": "IOL",
-      "reason": "The critic marked positive and about_sa as false, which does not meet the requirements to SERVE."
+      "reason": "The critic verdict is FAIL, with positive, about_sa, and accurate all marked as false."
     },
     {
-      "title": "Thando Mngomeni: Remembering the former Bafana Bafana midfie",
+      "title": "Joburg workers to miss December bonuses as City faces cash c",
       "source": "IOL",
-      "reason": "The story is an obituary, so positive is false."
-    },
-    {
-      "title": "WATCH: 13 arrested and 10 spaza shops closed during eThekwin",
-      "source": "IOL",
-      "reason": "The content is not explicitly about South Australia (about_sa is false)."
+      "reason": "The critic marked positive and accurate as false."
     }
   ],
   "feeds": [
