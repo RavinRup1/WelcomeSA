@@ -1,41 +1,52 @@
 {
-  "generated_at": "2026-12-10T00:59:23.551084+02:00",
+  "generated_at": "2026-12-12T02:42:30.436584+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Radiopane ready to fire Orlando Pirates to Carling Knockout title defence against Chiefs",
-      "summary": "Injury-free striker Boitumelo Radiopane is ready to carry his strong momentum into the upcoming match for Orlando Pirates. He is putting team success first as the squad prepares to defend their Carling Knockout crown against arch-rivals Kaizer Chiefs on Saturday.",
-      "angle": "It is wonderful to see a talented local sportsman overcome injury challenges and focus on teamwork ahead of such an exciting national fixture.",
+      "title": "Ramaphosa lights Flame of Democracy as South Africa marks Constitutionâs 30th anniversary",
+      "summary": "President Cyril Ramaphosa lit the Flame of Democracy at Constitution Hill in Johannesburg. The nation gathered to commemorate thirty years since Nelson Mandela signed the South African Constitution into law.",
+      "angle": "This milestone celebration honours our democratic foundations and inspires a unified national commitment to our constitutional values.",
       "source": "IOL",
-      "url": "https://iol.co.za/sport/soccer/psl/2026-12-09-radiopane-ready-to-fire-orlando-pirates-to-carling-knockout-title-defence-against-chiefs/",
-      "published": "Wed, 09 Dec 2026 17:15:00 GMT"
+      "url": "https://iol.co.za/sundayindependent/news/2026-12-11-ramaphosa-lights-flame-of-democracy-as-south-africa-marks-constitutions-30th-anniversary/",
+      "published": "Fri, 11 Dec 2026 18:52:06 GMT"
+    },
+    {
+      "title": "No ticket? Durban Fan Park to screen Carling Knockout Cup final",
+      "summary": "Football fans without tickets will still be able to experience the excitement of the Carling Knockout Cup final together. A dedicated public viewing area is being set up at Durban's Bay of Plenty to screen the match between Orlando Pirates and Kaizer Chiefs.",
+      "angle": "This ensures that no supporter misses out on the big game and fosters a shared community spirit.",
+      "source": "IOL",
+      "url": "https://iol.co.za/sport/soccer/psl/2026-12-11-no-ticket-durban-fan-park-to-screen-carling-knockout-cup-final/",
+      "published": "Fri, 11 Dec 2026 18:47:00 GMT"
+    },
+    {
+      "title": "Observing human rights with a new mindset",
+      "summary": "Reflecting on Human Rights Day, a fresh perspective highlights that safeguarding our fundamental rights goes beyond mere legislation. It calls for a deeper shift in how we embrace dignity, equality, shared responsibility, and our common humanity.",
+      "angle": "This is progress because it encourages a cultural and mindset shift toward genuine human connection and mutual respect.",
+      "source": "IOL",
+      "url": "https://iol.co.za/ios/opinion/2026-12-11-observing-human-rights-with-a-new-mindset/",
+      "published": "Fri, 11 Dec 2026 18:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Calls grow for Anti-Gang Unit action after Hanover Park shoo",
-      "source": "IOL",
-      "reason": "The critic verdict is FAIL because positive is false."
-    },
-    {
-      "title": "Sports broadcaster Neil Andrews in stable but critical condi",
-      "source": "IOL",
-      "reason": "The positive criterion is false."
-    },
-    {
-      "title": "Groups call on Cape Town Holocaust Centre to acknowledge Gaz",
-      "source": "IOL",
-      "reason": "The critic marked positive as false, which fails the requirement for SERVE."
-    },
-    {
-      "title": "Pakistani man loses bid to retain US residency after failing",
-      "source": "IOL",
-      "reason": "The critic verdict is FAIL, with positive, about_sa, and accurate all marked as false."
-    },
-    {
-      "title": "Joburg workers to miss December bonuses as City faces cash c",
+      "title": "Brighton Mhlongo warns Kaizer Chiefs of a vengeful Orlando P",
       "source": "IOL",
       "reason": "The critic marked positive and accurate as false."
+    },
+    {
+      "title": "Cape Flats gang tensions: Road barricades leave residents st",
+      "source": "IOL",
+      "reason": "The critic marked 'positive' as false, failing the requirement for all three conditions to be true."
+    },
+    {
+      "title": "Exclusive: Maela predicts Pirates victory over Chiefs in sol",
+      "source": "IOL",
+      "reason": "Missing evaluation data for positive, about_sa, and accurate."
+    },
+    {
+      "title": "Siphesihle Ndlovu puts Pirates loyalty aside to hunt Carling",
+      "source": "IOL",
+      "reason": "rejected"
     }
   ],
   "feeds": [
