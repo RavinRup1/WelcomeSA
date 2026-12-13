@@ -1,52 +1,73 @@
 {
-  "generated_at": "2026-12-12T02:42:30.436584+02:00",
+  "generated_at": "2026-12-14T01:00:40.391186+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Ramaphosa lights Flame of Democracy as South Africa marks Constitutionâs 30th anniversary",
-      "summary": "President Cyril Ramaphosa lit the Flame of Democracy at Constitution Hill in Johannesburg. The nation gathered to commemorate thirty years since Nelson Mandela signed the South African Constitution into law.",
-      "angle": "This milestone celebration honours our democratic foundations and inspires a unified national commitment to our constitutional values.",
+      "title": "How Chappies became South Africaâs original search engine",
+      "summary": "Chappies evolved from a simple piece of bubblegum handed out as small change at corner cafes into a beloved South African staple. Through its trivia-filled wrappers and schoolyard competitions, it grew to become far more than just a sweet.",
+      "angle": "This is a nostalgic look at how a humble South African treat grew into a cherished cultural icon of shared knowledge and community.",
       "source": "IOL",
-      "url": "https://iol.co.za/sundayindependent/news/2026-12-11-ramaphosa-lights-flame-of-democracy-as-south-africa-marks-constitutions-30th-anniversary/",
-      "published": "Fri, 11 Dec 2026 18:52:06 GMT"
+      "url": "https://iol.co.za/business/2026-12-13-how-chappies-became-south-africas-original-search-engine/",
+      "published": "Sun, 13 Dec 2026 20:00:00 GMT"
     },
     {
-      "title": "No ticket? Durban Fan Park to screen Carling Knockout Cup final",
-      "summary": "Football fans without tickets will still be able to experience the excitement of the Carling Knockout Cup final together. A dedicated public viewing area is being set up at Durban's Bay of Plenty to screen the match between Orlando Pirates and Kaizer Chiefs.",
-      "angle": "This ensures that no supporter misses out on the big game and fosters a shared community spirit.",
+      "title": "Cape Town approves R9.8m land sale for Christel House school",
+      "summary": "The City of Cape Town has approved the sale of municipal land in Strandfontein to Christel House South Africa. This land will be used by the independent no-fee school to expand its educational facilities in Mitchells Plain.",
+      "angle": "This expansion creates valuable opportunities for quality education and community development in the area.",
       "source": "IOL",
-      "url": "https://iol.co.za/sport/soccer/psl/2026-12-11-no-ticket-durban-fan-park-to-screen-carling-knockout-cup-final/",
-      "published": "Fri, 11 Dec 2026 18:47:00 GMT"
+      "url": "https://iol.co.za/capeargus/news/2026-12-13-cape-town-approves-r98m-land-sale-for-christel-house-school/",
+      "published": "Sun, 13 Dec 2026 19:00:00 GMT"
     },
     {
-      "title": "Observing human rights with a new mindset",
-      "summary": "Reflecting on Human Rights Day, a fresh perspective highlights that safeguarding our fundamental rights goes beyond mere legislation. It calls for a deeper shift in how we embrace dignity, equality, shared responsibility, and our common humanity.",
-      "angle": "This is progress because it encourages a cultural and mindset shift toward genuine human connection and mutual respect.",
+      "title": "Bigg Pull team completes 41-day, 1 671km truck pull in Paarl",
+      "summary": "The dedicated 20-member Bigg Pull Power Team has successfully completed their extraordinary 41-day expedition across four provinces. They traveled 1,671 kilometres from Centurion to Paarl while pulling a heavy truck to support 20 worthy charities.",
+      "angle": "This remarkable feat showcases immense teamwork and compassion to uplift local communities.",
       "source": "IOL",
-      "url": "https://iol.co.za/ios/opinion/2026-12-11-observing-human-rights-with-a-new-mindset/",
-      "published": "Fri, 11 Dec 2026 18:00:00 GMT"
+      "url": "https://iol.co.za/capeargus/news/2026-12-13-bigg-pull-team-completes-41-day-1-671km-truck-pull-in-paarl/",
+      "published": "Sun, 13 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "Proteas seamers rip through Bangladesh before lightning halts play in Centurion",
+      "summary": "The Proteas seamers made an impressive start during the third and final T20 International against Bangladesh at SuperSport Park. They successfully claimed five wickets before a lightning interruption temporarily halted play.",
+      "angle": "This is a great display of cricketing prowess and strong bowling form by the South African team.",
+      "source": "IOL",
+      "url": "https://iol.co.za/sport/cricket/proteas/2026-12-13-proteas-seamers-rip-through-bangladesh-before-lightning-halts-play-in-centurion/",
+      "published": "Sun, 13 Dec 2026 16:50:00 GMT"
+    },
+    {
+      "title": "Bigg Pull team completes 1,671km Centurion-to-Paarl charity challenge",
+      "summary": "The dedicated 20-member Bigg Pull Power Team has successfully completed a remarkable 1,671km journey from Centurion to Paarl. Over the course of 41 days, they pulled a truck across four provinces to provide meaningful support for 20 different charities.",
+      "angle": "This incredible feat of endurance highlights South African solidarity and community support for charitable causes.",
+      "source": "IOL",
+      "url": "https://iol.co.za/capetimes/news/2026-12-13-bigg-pull-team-completes-1671km-centurion-to-paarl-charity-challenge/",
+      "published": "Sun, 13 Dec 2026 16:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Brighton Mhlongo warns Kaizer Chiefs of a vengeful Orlando P",
+      "title": "Stormers pay the price for costly first-half errors in Borde",
       "source": "IOL",
-      "reason": "The critic marked positive and accurate as false."
+      "reason": "The critic's evaluation indicates that positive, about_sa, and accurate are not all true."
     },
     {
-      "title": "Cape Flats gang tensions: Road barricades leave residents st",
+      "title": "Three men killed, fourth wounded in Khayelitsha shooting",
       "source": "IOL",
-      "reason": "The critic marked 'positive' as false, failing the requirement for all three conditions to be true."
+      "reason": "The story is about a violent crime and triple murder, which violates the requirement for a genuinely positive story or n"
     },
     {
-      "title": "Exclusive: Maela predicts Pirates victory over Chiefs in sol",
+      "title": "Two women to face to court over R44 murder near Gordon's Bay",
       "source": "IOL",
-      "reason": "Missing evaluation data for positive, about_sa, and accurate."
+      "reason": "The critic marked 'positive' as false, which fails the requirement for a positive story."
     },
     {
-      "title": "Siphesihle Ndlovu puts Pirates loyalty aside to hunt Carling",
+      "title": "Cape Town funeral industry demands independent oversight aft",
       "source": "IOL",
-      "reason": "rejected"
+      "reason": "The critic marked positive as false and accurate as false, failing the criteria."
+    },
+    {
+      "title": "Three shot dead in Khayelitsha as police hunt gunmen",
+      "source": "IOL",
+      "reason": "The story violates the positive news requirement."
     }
   ],
   "feeds": [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:38:58.218146+02:00",
+  "generated_at": "2026-12-14T00:57:37.527648+02:00",
   "events": [],
   "dropped": [
     {
@@ -131,9 +131,9 @@
         "https://webtickets.co.za/eventmanager/Profiles.aspx",
         "https://webtickets.co.za/v2/MyEventPasses.aspx",
         "https://webtickets.co.za/v2/MyWebTickets.aspx",
-        "https://webtickets.co.za/v2/event.aspx?itemid=1601702161",
-        "https://webtickets.co.za/v2/event.aspx?itemid=1603748666",
-        "https://webtickets.co.za/v2/event.aspx?itemid=1601520671"
+        "https://webtickets.co.za/v2/event.aspx?itemid=1601520671",
+        "https://webtickets.co.za/v2/event.aspx?itemid=1604242563",
+        "https://webtickets.co.za/v2/event.aspx?itemid=1585447032"
       ],
       "debug_href_sample": [
         "apple-touch-icon.png",
