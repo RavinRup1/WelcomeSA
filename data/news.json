@@ -1,73 +1,41 @@
 {
-  "generated_at": "2026-12-14T01:00:40.391186+02:00",
+  "generated_at": "2026-12-15T05:56:06.496043+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "How Chappies became South Africaâs original search engine",
-      "summary": "Chappies evolved from a simple piece of bubblegum handed out as small change at corner cafes into a beloved South African staple. Through its trivia-filled wrappers and schoolyard competitions, it grew to become far more than just a sweet.",
-      "angle": "This is a nostalgic look at how a humble South African treat grew into a cherished cultural icon of shared knowledge and community.",
+      "title": "New 2,394-hectare nature reserve declared near Bitterfontein",
+      "summary": "The newly declared Sewejaarskop Nature Reserve spans two thousand three hundred and ninety-four hectares west of Bitterfontein. This protected area was established through CapeNature's Biodiversity Stewardship Programme to safeguard vital local ecosystems.",
+      "angle": "This expansion of protected land helps preserve the internationally recognized Succulent Karoo biodiversity hotspot for future generations.",
       "source": "IOL",
-      "url": "https://iol.co.za/business/2026-12-13-how-chappies-became-south-africas-original-search-engine/",
-      "published": "Sun, 13 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "Cape Town approves R9.8m land sale for Christel House school",
-      "summary": "The City of Cape Town has approved the sale of municipal land in Strandfontein to Christel House South Africa. This land will be used by the independent no-fee school to expand its educational facilities in Mitchells Plain.",
-      "angle": "This expansion creates valuable opportunities for quality education and community development in the area.",
-      "source": "IOL",
-      "url": "https://iol.co.za/capeargus/news/2026-12-13-cape-town-approves-r98m-land-sale-for-christel-house-school/",
-      "published": "Sun, 13 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "title": "Bigg Pull team completes 41-day, 1 671km truck pull in Paarl",
-      "summary": "The dedicated 20-member Bigg Pull Power Team has successfully completed their extraordinary 41-day expedition across four provinces. They traveled 1,671 kilometres from Centurion to Paarl while pulling a heavy truck to support 20 worthy charities.",
-      "angle": "This remarkable feat showcases immense teamwork and compassion to uplift local communities.",
-      "source": "IOL",
-      "url": "https://iol.co.za/capeargus/news/2026-12-13-bigg-pull-team-completes-41-day-1-671km-truck-pull-in-paarl/",
-      "published": "Sun, 13 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "title": "Proteas seamers rip through Bangladesh before lightning halts play in Centurion",
-      "summary": "The Proteas seamers made an impressive start during the third and final T20 International against Bangladesh at SuperSport Park. They successfully claimed five wickets before a lightning interruption temporarily halted play.",
-      "angle": "This is a great display of cricketing prowess and strong bowling form by the South African team.",
-      "source": "IOL",
-      "url": "https://iol.co.za/sport/cricket/proteas/2026-12-13-proteas-seamers-rip-through-bangladesh-before-lightning-halts-play-in-centurion/",
-      "published": "Sun, 13 Dec 2026 16:50:00 GMT"
-    },
-    {
-      "title": "Bigg Pull team completes 1,671km Centurion-to-Paarl charity challenge",
-      "summary": "The dedicated 20-member Bigg Pull Power Team has successfully completed a remarkable 1,671km journey from Centurion to Paarl. Over the course of 41 days, they pulled a truck across four provinces to provide meaningful support for 20 different charities.",
-      "angle": "This incredible feat of endurance highlights South African solidarity and community support for charitable causes.",
-      "source": "IOL",
-      "url": "https://iol.co.za/capetimes/news/2026-12-13-bigg-pull-team-completes-1671km-centurion-to-paarl-charity-challenge/",
-      "published": "Sun, 13 Dec 2026 16:00:00 GMT"
+      "url": "https://iol.co.za/capeargus/news/2026-12-14-new-2394-hectare-nature-reserve-declared-near-bitterfontein/",
+      "published": "Mon, 14 Dec 2026 19:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Stormers pay the price for costly first-half errors in Borde",
+      "title": "The great South African Christmas trifle debate",
       "source": "IOL",
-      "reason": "The critic's evaluation indicates that positive, about_sa, and accurate are not all true."
+      "reason": "The critic marked 'positive' and 'accurate' as false."
     },
     {
-      "title": "Three men killed, fourth wounded in Khayelitsha shooting",
+      "title": "Will interest rates rise or fall in 2027? Three possible sce",
       "source": "IOL",
-      "reason": "The story is about a violent crime and triple murder, which violates the requirement for a genuinely positive story or n"
+      "reason": "The critic marked positive as false, which requires a DROP decision."
     },
     {
-      "title": "Two women to face to court over R44 murder near Gordon's Bay",
+      "title": "Gauteng traffic police arrest 91 motorists in drunk-driving ",
       "source": "IOL",
-      "reason": "The critic marked 'positive' as false, which fails the requirement for a positive story."
+      "reason": "The critic marked 'positive' as false, which triggers a DROP."
     },
     {
-      "title": "Cape Town funeral industry demands independent oversight aft",
+      "title": "Questions mount after Hawks seize 162 firearms at Denelâs ",
       "source": "IOL",
-      "reason": "The critic marked positive as false and accurate as false, failing the criteria."
+      "reason": "The positive criterion is false."
     },
     {
-      "title": "Three shot dead in Khayelitsha as police hunt gunmen",
+      "title": "Former police sergeant arrested after Piketberg pub shooting",
       "source": "IOL",
-      "reason": "The story violates the positive news requirement."
+      "reason": "Missing evaluation data from the critic."
     }
   ],
   "feeds": [
