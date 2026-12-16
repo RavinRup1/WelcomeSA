@@ -1,41 +1,64 @@
 {
-  "generated_at": "2026-12-15T05:56:06.496043+02:00",
+  "generated_at": "2026-12-16T20:11:29.640779+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "New 2,394-hectare nature reserve declared near Bitterfontein",
-      "summary": "The newly declared Sewejaarskop Nature Reserve spans two thousand three hundred and ninety-four hectares west of Bitterfontein. This protected area was established through CapeNature's Biodiversity Stewardship Programme to safeguard vital local ecosystems.",
-      "angle": "This expansion of protected land helps preserve the internationally recognized Succulent Karoo biodiversity hotspot for future generations.",
+      "title": "Cape Town Carols return to Kirstenbosch for four festive nights",
+      "summary": "Cape Town Carols are returning to Kirstenbosch for four festive nights from 17 to 20 December. Visitors can enjoy the celebrations with lawn tickets starting from R135 and a new Smart Shopper seating option.",
+      "angle": "This beloved annual event brings communities together in a world-class local setting to celebrate the festive season.",
       "source": "IOL",
-      "url": "https://iol.co.za/capeargus/news/2026-12-14-new-2394-hectare-nature-reserve-declared-near-bitterfontein/",
-      "published": "Mon, 14 Dec 2026 19:00:00 GMT"
+      "url": "https://iol.co.za/capetimes/arts-portal/2026-12-16-cape-town-carols-return-to-kirstenbosch-for-four-festive-nights/",
+      "published": "Wed, 16 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "Driving vs flying from Johannesburg to Durban: Which is the cheaper option?",
+      "summary": "Durban is preparing to welcome an estimated 1.2 million visitors this festive season with approved events, safety operations, and beach celebrations. Travellers heading home for the holidays can also compare the costs of driving versus flying from Johannesburg.",
+      "angle": "It helps travellers make informed choices while celebrating a bustling and well-prepared festive season in eThekwini.",
+      "source": "IOL",
+      "url": "https://iol.co.za/the-star/lifestyle/2026-12-16-driving-vs-flying-from-johannesburg-to-durban-which-is-the-cheaper-option/",
+      "published": "Wed, 16 Dec 2026 17:12:57 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "The great South African Christmas trifle debate",
+      "title": "National Treasury opens new criminal cases over municipal pe",
       "source": "IOL",
-      "reason": "The critic marked 'positive' and 'accurate' as false."
+      "reason": "The story is about criminal cases and corruption in municipalities, which is negative news framed positively."
     },
     {
-      "title": "Will interest rates rise or fall in 2027? Three possible sce",
+      "title": "Jacob Zuma calls for black political unity as MK Party embra",
       "source": "IOL",
-      "reason": "The critic marked positive as false, which requires a DROP decision."
+      "reason": "positive, about_sa, and accurate are not all true"
     },
     {
-      "title": "Gauteng traffic police arrest 91 motorists in drunk-driving ",
-      "source": "IOL",
-      "reason": "The critic marked 'positive' as false, which triggers a DROP."
-    },
-    {
-      "title": "Questions mount after Hawks seize 162 firearms at Denelâs ",
+      "title": "Delft TRA6 security guards say gunmen robbed them at gunpoin",
       "source": "IOL",
       "reason": "The positive criterion is false."
     },
     {
-      "title": "Former police sergeant arrested after Piketberg pub shooting",
+      "title": "Two human skeletons found in underground tunnels at Bree Sub",
       "source": "IOL",
-      "reason": "Missing evaluation data from the critic."
+      "reason": "The story is not positive and failed accuracy/relevance criteria."
+    },
+    {
+      "title": "Extreme fire danger warning for parts of Western Cape",
+      "source": "IOL",
+      "reason": "The story is not positive and failed the accuracy check by the critic."
+    },
+    {
+      "title": "Kaur ton powers India to 80-run ODI win despite Wyngaard her",
+      "source": "IOL",
+      "reason": "The positive criterion is false."
+    },
+    {
+      "title": "Orlando Pirates frustrated by Richards Bay stalemate after C",
+      "source": "IOL",
+      "reason": "The story is not positive as required by the criteria."
+    },
+    {
+      "title": "South Africa confirms 21 cases of new COVID-19 variant PJ.2.",
+      "source": "IOL",
+      "reason": "The story is not genuinely positive, meeting the criteria for a DROP decision."
     }
   ],
   "feeds": [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:52:04.366440+02:00",
+  "generated_at": "2026-12-16T20:08:24.470899+02:00",
   "events": [],
   "dropped": [
     {
@@ -8,7 +8,12 @@
       "reason": "gate0: not confirmed KZN"
     },
     {
-      "name": "Sunbet Beach Party with Scorpion Kings at Nedbank Golf Challenge",
+      "name": "Day One Fest",
+      "source": "Ticketpro festivals",
+      "reason": "gate0: not confirmed KZN"
+    },
+    {
+      "name": "Pulse Media Leadership Conference 2027",
       "source": "Ticketpro festivals",
       "reason": "gate0: not confirmed KZN"
     },
@@ -18,7 +23,12 @@
       "reason": "gate0: not confirmed KZN"
     },
     {
-      "name": "Sunbet Beach Party with Scorpion Kings at Nedbank Golf Challenge",
+      "name": "Day One Fest",
+      "source": "Ticketpro concerts",
+      "reason": "gate0: not confirmed KZN"
+    },
+    {
+      "name": "Pulse Media Leadership Conference 2027",
       "source": "Ticketpro concerts",
       "reason": "gate0: not confirmed KZN"
     }
@@ -28,7 +38,7 @@
       "name": "Ticketpro festivals",
       "url": "https://www.ticketpro.co.za/categories/festivals",
       "ok": true,
-      "events_found": 2,
+      "events_found": 3,
       "note": "",
       "http": 200,
       "debug_links": [
@@ -56,7 +66,7 @@
       "name": "Ticketpro concerts",
       "url": "https://www.ticketpro.co.za/categories/concerts",
       "ok": true,
-      "events_found": 2,
+      "events_found": 3,
       "note": "",
       "http": 200,
       "debug_links": [
