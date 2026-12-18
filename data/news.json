@@ -1,64 +1,56 @@
 {
-  "generated_at": "2026-12-16T20:11:29.640779+02:00",
+  "generated_at": "2026-12-19T00:32:38.655761+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Cape Town Carols return to Kirstenbosch for four festive nights",
-      "summary": "Cape Town Carols are returning to Kirstenbosch for four festive nights from 17 to 20 December. Visitors can enjoy the celebrations with lawn tickets starting from R135 and a new Smart Shopper seating option.",
-      "angle": "This beloved annual event brings communities together in a world-class local setting to celebrate the festive season.",
+      "title": "From roasts to desserts, twin chefs put Rooibos on the Christmas menu",
+      "summary": "Twin chefs Lebo and Tebo Ndala are sharing a special selection of festive recipes featuring local Rooibos. Their creative culinary ideas help home cooks prepare a memorable Christmas feast for family and friends.",
+      "angle": "This is progress because talented local chefs are inspiring South Africans to celebrate the holidays with homegrown flavours.",
       "source": "IOL",
-      "url": "https://iol.co.za/capetimes/arts-portal/2026-12-16-cape-town-carols-return-to-kirstenbosch-for-four-festive-nights/",
-      "published": "Wed, 16 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "title": "Driving vs flying from Johannesburg to Durban: Which is the cheaper option?",
-      "summary": "Durban is preparing to welcome an estimated 1.2 million visitors this festive season with approved events, safety operations, and beach celebrations. Travellers heading home for the holidays can also compare the costs of driving versus flying from Johannesburg.",
-      "angle": "It helps travellers make informed choices while celebrating a bustling and well-prepared festive season in eThekwini.",
-      "source": "IOL",
-      "url": "https://iol.co.za/the-star/lifestyle/2026-12-16-driving-vs-flying-from-johannesburg-to-durban-which-is-the-cheaper-option/",
-      "published": "Wed, 16 Dec 2026 17:12:57 GMT"
+      "url": "https://iol.co.za/capeargus/lifestyle/2026-12-18-from-roasts-to-desserts-twin-chefs-put-rooibos-on-the-christmas-menu/",
+      "published": "Fri, 18 Dec 2026 17:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "National Treasury opens new criminal cases over municipal pe",
+      "title": "Mogalakwena municipal manager faces second arrest as Hawks p",
       "source": "IOL",
-      "reason": "The story is about criminal cases and corruption in municipalities, which is negative news framed positively."
+      "reason": "The critic marked 'positive' and 'accurate' as false."
     },
     {
-      "title": "Jacob Zuma calls for black political unity as MK Party embra",
+      "title": "Cosatu warns of further hardship for workers as electricity ",
       "source": "IOL",
-      "reason": "positive, about_sa, and accurate are not all true"
+      "reason": "The story is not positive and is inaccurate according to the critic evaluation."
     },
     {
-      "title": "Delft TRA6 security guards say gunmen robbed them at gunpoin",
+      "title": "Golden Arrow fares rise again: 2.9% increase hits commuters ",
       "source": "IOL",
       "reason": "The positive criterion is false."
     },
     {
-      "title": "Two human skeletons found in underground tunnels at Bree Sub",
+      "title": "Kwaito Star Msawawa dies at 37",
       "source": "IOL",
-      "reason": "The story is not positive and failed accuracy/relevance criteria."
+      "reason": "The critic marked positive as false, which violates the condition for SERVE."
     },
     {
-      "title": "Extreme fire danger warning for parts of Western Cape",
+      "title": "Tongaat Hulett crisis: Payment delays and early mill closure",
       "source": "IOL",
-      "reason": "The story is not positive and failed the accuracy check by the critic."
+      "reason": "The positive condition is false."
     },
     {
-      "title": "Kaur ton powers India to 80-run ODI win despite Wyngaard her",
+      "title": "Bank to repay R2.75m after failing to act on customer's frau",
       "source": "IOL",
-      "reason": "The positive criterion is false."
+      "reason": "positive is false"
     },
     {
-      "title": "Orlando Pirates frustrated by Richards Bay stalemate after C",
+      "title": "Newlands pool fees soar: City defends R126 family entry cost",
       "source": "IOL",
-      "reason": "The story is not positive as required by the criteria."
+      "reason": "The critic verdict is FAIL because positive is false."
     },
     {
-      "title": "South Africa confirms 21 cases of new COVID-19 variant PJ.2.",
+      "title": "England's Â£2m magic man Sonny Baker leaves Proteas staring ",
       "source": "IOL",
-      "reason": "The story is not genuinely positive, meeting the criteria for a DROP decision."
+      "reason": "The story is about a disastrous day of cricket for the Proteas, which is negative news and not national progress."
     }
   ],
   "feeds": [
