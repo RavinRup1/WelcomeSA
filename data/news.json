@@ -1,56 +1,61 @@
 {
-  "generated_at": "2026-12-19T00:32:38.655761+02:00",
+  "generated_at": "2026-12-21T02:01:23.571589+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "From roasts to desserts, twin chefs put Rooibos on the Christmas menu",
-      "summary": "Twin chefs Lebo and Tebo Ndala are sharing a special selection of festive recipes featuring local Rooibos. Their creative culinary ideas help home cooks prepare a memorable Christmas feast for family and friends.",
-      "angle": "This is progress because talented local chefs are inspiring South Africans to celebrate the holidays with homegrown flavours.",
+      "title": "Oswin Appollis fires Orlando Pirates to crucial CAF Champions League win over Colombe Sportive",
+      "summary": "Oswin Appollis secured a crucial victory for Orlando Pirates against Colombe Sportive in Cameroon. This important win breathes fresh life into the team's CAF Champions League quarter-final push.",
+      "angle": "This success on the continental stage showcases South African sporting talent and keeps national hopes alive.",
       "source": "IOL",
-      "url": "https://iol.co.za/capeargus/lifestyle/2026-12-18-from-roasts-to-desserts-twin-chefs-put-rooibos-on-the-christmas-menu/",
-      "published": "Fri, 18 Dec 2026 17:00:00 GMT"
+      "url": "https://iol.co.za/sport/soccer/africa/2026-12-20-oswin-appollis-fires-orlando-pirates-to-crucial-caf-champions-league-win-over-colombe-sportive/",
+      "published": "Sun, 20 Dec 2026 18:18:43 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Mogalakwena municipal manager faces second arrest as Hawks p",
+      "title": "Manchester United rock bottom at Christmas as relegation fea",
       "source": "IOL",
-      "reason": "The critic marked 'positive' and 'accurate' as false."
+      "reason": "The criteria for SERVE are not met as positive and about_sa are false."
     },
     {
-      "title": "Cosatu warns of further hardship for workers as electricity ",
+      "title": "Nine wanted suspects arrested in Khayelitsha festive-season ",
       "source": "IOL",
-      "reason": "The story is not positive and is inaccurate according to the critic evaluation."
+      "reason": "The story is not positive as required."
     },
     {
-      "title": "Golden Arrow fares rise again: 2.9% increase hits commuters ",
-      "source": "IOL",
-      "reason": "The positive criterion is false."
-    },
-    {
-      "title": "Kwaito Star Msawawa dies at 37",
-      "source": "IOL",
-      "reason": "The critic marked positive as false, which violates the condition for SERVE."
-    },
-    {
-      "title": "Tongaat Hulett crisis: Payment delays and early mill closure",
-      "source": "IOL",
-      "reason": "The positive condition is false."
-    },
-    {
-      "title": "Bank to repay R2.75m after failing to act on customer's frau",
+      "title": "Government targets landlords over unpaid municipal bills ami",
       "source": "IOL",
       "reason": "positive is false"
     },
     {
-      "title": "Newlands pool fees soar: City defends R126 family entry cost",
+      "title": "Maintenance defaulters face Christmas jail warning as arrear",
       "source": "IOL",
-      "reason": "The critic verdict is FAIL because positive is false."
+      "reason": "The critic marked positive as false and accurate as false."
     },
     {
-      "title": "England's Â£2m magic man Sonny Baker leaves Proteas staring ",
+      "title": "Road rage driver, 38, arrested after smashing man's window i",
       "source": "IOL",
-      "reason": "The story is about a disastrous day of cricket for the Proteas, which is negative news and not national progress."
+      "reason": "The story is about crime and road rage, failing the positive news requirement."
+    },
+    {
+      "title": "Teenager, 19, drowns after boat capsizes at Kleinmond lagoon",
+      "source": "IOL",
+      "reason": "Not a positive story despite being about South Africa and accurate."
+    },
+    {
+      "title": "Beyond hope: South Africa needs ethical leadership and actio",
+      "source": "IOL",
+      "reason": "The critic marked positive as false."
+    },
+    {
+      "title": "Rift Valley fever alert: Farmers warned as virus detected in",
+      "source": "IOL",
+      "reason": "The critic marked 'positive' as false, failing the condition that positive, about_sa, and accurate must all be true."
+    },
+    {
+      "title": "WATCH | Blue dragons wash ashore as Garden Route beaches fac",
+      "source": "IOL",
+      "reason": "The critic marked 'positive' as false, failing the requirement that positive, about_sa, and accurate must all be true."
     }
   ],
   "feeds": [
