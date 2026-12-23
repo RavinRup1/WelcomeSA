@@ -1,61 +1,49 @@
 {
-  "generated_at": "2026-12-21T02:01:23.571589+02:00",
+  "generated_at": "2026-12-23T16:28:43.160085+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Oswin Appollis fires Orlando Pirates to crucial CAF Champions League win over Colombe Sportive",
-      "summary": "Oswin Appollis secured a crucial victory for Orlando Pirates against Colombe Sportive in Cameroon. This important win breathes fresh life into the team's CAF Champions League quarter-final push.",
-      "angle": "This success on the continental stage showcases South African sporting talent and keeps national hopes alive.",
+      "title": "Phoenix sisters turn childhood food drive into a charity supporting vulnerable families",
+      "summary": "Two sisters from Phoenix have successfully transformed their childhood school food collection into a registered non-profit organisation. Today, their charity provides essential meals to those in need and actively empowers vulnerable women throughout the community.",
+      "angle": "This inspiring journey shows how small childhood efforts can blossom into lasting community upliftment and support.",
       "source": "IOL",
-      "url": "https://iol.co.za/sport/soccer/africa/2026-12-20-oswin-appollis-fires-orlando-pirates-to-crucial-caf-champions-league-win-over-colombe-sportive/",
-      "published": "Sun, 20 Dec 2026 18:18:43 GMT"
+      "url": "https://iol.co.za/dailynews/news/2026-12-23-phoenix-sisters-turn-childhood-food-drive-into-a-charity-supporting-vulnerable-families/",
+      "published": "Wed, 23 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "Hawks hunt romance scam syndicate after woman duped into giving man R2million of her pension",
+      "summary": "South Africa's Hawks have launched a dedicated manhunt to track down three men linked to a fraudulent romance syndicate. Law enforcement is actively pursuing justice to protect citizens from financial exploitation.",
+      "angle": "This proactive police action demonstrates law enforcement's commitment to holding fraudsters accountable and safeguarding the public.",
+      "source": "IOL",
+      "url": "https://iol.co.za/thepost/news/2026-12-23-hawks-hunt-romance-scam-syndicate-after-woman-duped-into-giving-man-r2million-of-her-pension/",
+      "published": "Wed, 23 Dec 2026 13:58:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Manchester United rock bottom at Christmas as relegation fea",
+      "title": "Eurovision 2027 boycotts grow as Spain pulls out over Gaza w",
       "source": "IOL",
-      "reason": "The criteria for SERVE are not met as positive and about_sa are false."
+      "reason": "The critic verdict is FAIL because the story is neither about South Africa nor positive."
     },
     {
-      "title": "Nine wanted suspects arrested in Khayelitsha festive-season ",
+      "title": "Cape Town pastor's Halaal boycott call sparks backlash over ",
       "source": "IOL",
-      "reason": "The story is not positive as required."
+      "reason": "Missing critic evaluation data to confirm positivity, relevance to South Africa, and accuracy."
     },
     {
-      "title": "Government targets landlords over unpaid municipal bills ami",
+      "title": "READ AGAIN | Meet the white Jeffreys Bay man wearing the EFF",
       "source": "IOL",
-      "reason": "positive is false"
+      "reason": "The critic verdict is FAIL because the positive criterion is false."
     },
     {
-      "title": "Maintenance defaulters face Christmas jail warning as arrear",
+      "title": "SACP's election gains spark debate over party's working-clas",
       "source": "IOL",
-      "reason": "The critic marked positive as false and accurate as false."
+      "reason": "The positive criterion is false."
     },
     {
-      "title": "Road rage driver, 38, arrested after smashing man's window i",
+      "title": "Open Letter to the Chairperson of the Board and Group Compan",
       "source": "IOL",
-      "reason": "The story is about crime and road rage, failing the positive news requirement."
-    },
-    {
-      "title": "Teenager, 19, drowns after boat capsizes at Kleinmond lagoon",
-      "source": "IOL",
-      "reason": "Not a positive story despite being about South Africa and accurate."
-    },
-    {
-      "title": "Beyond hope: South Africa needs ethical leadership and actio",
-      "source": "IOL",
-      "reason": "The critic marked positive as false."
-    },
-    {
-      "title": "Rift Valley fever alert: Farmers warned as virus detected in",
-      "source": "IOL",
-      "reason": "The critic marked 'positive' as false, failing the condition that positive, about_sa, and accurate must all be true."
-    },
-    {
-      "title": "WATCH | Blue dragons wash ashore as Garden Route beaches fac",
-      "source": "IOL",
-      "reason": "The critic marked 'positive' as false, failing the requirement that positive, about_sa, and accurate must all be true."
+      "reason": "The critic verdict is FAIL because positive is false."
     }
   ],
   "feeds": [
