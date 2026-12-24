@@ -1,49 +1,54 @@
 {
-  "generated_at": "2026-12-23T16:28:43.160085+02:00",
+  "generated_at": "2026-12-24T16:59:14.926859+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Phoenix sisters turn childhood food drive into a charity supporting vulnerable families",
-      "summary": "Two sisters from Phoenix have successfully transformed their childhood school food collection into a registered non-profit organisation. Today, their charity provides essential meals to those in need and actively empowers vulnerable women throughout the community.",
-      "angle": "This inspiring journey shows how small childhood efforts can blossom into lasting community upliftment and support.",
+      "title": "Madlanga Commission puts police accountability and reform under spotlight",
+      "summary": "The Madlanga Commission hearings in 2026 uncovered corruption and criminal infiltration within South Africa's criminal justice system. These investigations have already prompted nineteen arrests, disciplinary actions, and crucial proposals for police reform.",
+      "angle": "This is progress because it actively roots out corruption and strengthens accountability within the police service.",
       "source": "IOL",
-      "url": "https://iol.co.za/dailynews/news/2026-12-23-phoenix-sisters-turn-childhood-food-drive-into-a-charity-supporting-vulnerable-families/",
-      "published": "Wed, 23 Dec 2026 14:00:00 GMT"
+      "url": "https://iol.co.za/mercury/news/2026-12-24-madlanga-commission-puts-police-accountability-and-reform-under-spotlight/",
+      "published": "Thu, 24 Dec 2026 14:00:00 GMT"
     },
     {
-      "title": "Hawks hunt romance scam syndicate after woman duped into giving man R2million of her pension",
-      "summary": "South Africa's Hawks have launched a dedicated manhunt to track down three men linked to a fraudulent romance syndicate. Law enforcement is actively pursuing justice to protect citizens from financial exploitation.",
-      "angle": "This proactive police action demonstrates law enforcement's commitment to holding fraudsters accountable and safeguarding the public.",
+      "title": "Pieter-Steph du Toit: The Springbok who played a World Cup final stitched up with his fatherâs hamstring",
+      "summary": "Springbok star Pieter-Steph du Toit achieved incredible success after his rugby career was saved by a remarkable sacrifice from his father. This touching family dedication allowed him to continue playing at the highest level and help the team win back to back world titles.",
+      "angle": "It is a heartwarming tale of family devotion and resilience that highlights the deep personal bonds behind South African sporting greatness.",
       "source": "IOL",
-      "url": "https://iol.co.za/thepost/news/2026-12-23-hawks-hunt-romance-scam-syndicate-after-woman-duped-into-giving-man-r2million-of-her-pension/",
-      "published": "Wed, 23 Dec 2026 13:58:00 GMT"
+      "url": "https://iol.co.za/sport/opinion/2026-12-24-pieter-steph-du-toit-the-springbok-who-played-a-world-cup-final-stitched-up-with-his-fathers-hamstring/",
+      "published": "Thu, 24 Dec 2026 14:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Eurovision 2027 boycotts grow as Spain pulls out over Gaza w",
+      "title": "Urgent recall of two blood pressure medicines over falsified",
       "source": "IOL",
-      "reason": "The critic verdict is FAIL because the story is neither about South Africa nor positive."
+      "reason": "The critic marked positive and accurate as false."
     },
     {
-      "title": "Cape Town pastor's Halaal boycott call sparks backlash over ",
+      "title": "Five Christmas movies worth watching year after year",
       "source": "IOL",
-      "reason": "Missing critic evaluation data to confirm positivity, relevance to South Africa, and accuracy."
+      "reason": "The story is not about South Africa."
     },
     {
-      "title": "READ AGAIN | Meet the white Jeffreys Bay man wearing the EFF",
+      "title": "December spending, drinking and family pressure: A festive-s",
       "source": "IOL",
-      "reason": "The critic verdict is FAIL because the positive criterion is false."
+      "reason": "The content is not positive."
     },
     {
-      "title": "SACP's election gains spark debate over party's working-clas",
+      "title": "Former Piketberg cop to spend Christmas behind bars as bail ",
       "source": "IOL",
       "reason": "The positive criterion is false."
     },
     {
-      "title": "Open Letter to the Chairperson of the Board and Group Compan",
+      "title": "Two men, one girlfriend: Durban love triangle takes dramatic",
       "source": "IOL",
-      "reason": "The critic verdict is FAIL because positive is false."
+      "reason": "Not positive."
+    },
+    {
+      "title": "Western Cape divorce figures reveal striking finding: Wives ",
+      "source": "IOL",
+      "reason": "The story is about divorce statistics, which is not genuinely a positive story or national progress."
     }
   ],
   "feeds": [
