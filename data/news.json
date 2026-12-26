@@ -1,54 +1,65 @@
 {
-  "generated_at": "2026-12-24T16:59:14.926859+02:00",
+  "generated_at": "2026-12-26T16:20:55.505883+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Madlanga Commission puts police accountability and reform under spotlight",
-      "summary": "The Madlanga Commission hearings in 2026 uncovered corruption and criminal infiltration within South Africa's criminal justice system. These investigations have already prompted nineteen arrests, disciplinary actions, and crucial proposals for police reform.",
-      "angle": "This is progress because it actively roots out corruption and strengthens accountability within the police service.",
+      "title": "Looking back at a historic night: Watching Durban City's historic triumph with my dad",
+      "summary": "Durban City FC made history by becoming the first team from KwaZulu-Natal to lift the Nedbank Cup. Sharing this momentous triumph with his dad allowed Myron Naicker to reflect on the power of sport to bridge generational divides.",
+      "angle": "This milestone victory showcases how football unites families and helps heal communities across the country.",
       "source": "IOL",
-      "url": "https://iol.co.za/mercury/news/2026-12-24-madlanga-commission-puts-police-accountability-and-reform-under-spotlight/",
-      "published": "Thu, 24 Dec 2026 14:00:00 GMT"
+      "url": "https://iol.co.za/sport/opinion/2026-12-26-looking-back-at-a-historic-night-watching-durban-citys-historic-triumph-with-my-dad/",
+      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
     },
     {
-      "title": "Pieter-Steph du Toit: The Springbok who played a World Cup final stitched up with his fatherâs hamstring",
-      "summary": "Springbok star Pieter-Steph du Toit achieved incredible success after his rugby career was saved by a remarkable sacrifice from his father. This touching family dedication allowed him to continue playing at the highest level and help the team win back to back world titles.",
-      "angle": "It is a heartwarming tale of family devotion and resilience that highlights the deep personal bonds behind South African sporting greatness.",
+      "title": "Bank slashes R181 000 loan debt to capital after ombud uncovers affordability failures",
+      "summary": "A banking ombud investigation has exposed flaws in a loan affordability assessment, prompting a bank to waive all future interest and reverse more than R34 000 in charges. This intervention helps a South African facing financial pressure by reducing their loan debt to capital.",
+      "angle": "This is a positive step forward for consumer protection and responsible lending practices in South Africa.",
       "source": "IOL",
-      "url": "https://iol.co.za/sport/opinion/2026-12-24-pieter-steph-du-toit-the-springbok-who-played-a-world-cup-final-stitched-up-with-his-fathers-hamstring/",
-      "published": "Thu, 24 Dec 2026 14:00:00 GMT"
+      "url": "https://iol.co.za/mercury/news/2026-12-26-bank-slashes-r181-000-loan-debt-to-capital-after-ombud-uncovers-affordability-failures/",
+      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "Wellington social worker is Western Cape's sole contender in Miss Universe SA Top 50",
+      "summary": "Wellington social worker Marene Matthee has proudly secured her place in the Miss Universe South Africa Top 50 as the Western Cape's sole representative. She plans to use this remarkable platform to champion children's rights and protect vulnerable children.",
+      "angle": "It is inspiring to see a dedicated social worker representing the Western Cape on a national stage to advocate for vulnerable children.",
+      "source": "IOL",
+      "url": "https://iol.co.za/capeargus/lifestyle/2026-12-26-wellington-social-worker-is-western-capes-sole-contender-in-miss-universe-sa-top-50/",
+      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "âShare the earth, celebrate our differencesâ: Raymond Perrierâs heartfelt Christmas farewell to Durban",
+      "summary": "Dr Raymond Perrier reflects on Durban's rich heritage and community spirit as he prepares to leave his role as director of the Denis Hurley Centre after twelve years. In his heartfelt Christmas message, he encourages residents to embrace diverse cultures and continue putting service to others first.",
+      "angle": "It highlights inspiring leadership and a message of unity that celebrates South Africa's diverse cultural and religious communities.",
+      "source": "IOL",
+      "url": "https://iol.co.za/sunday-tribune/opinion/2026-12-26-share-the-earth-celebrate-our-differences-raymond-perriers-heartfelt-christmas-farewell-to-durban/",
+      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Urgent recall of two blood pressure medicines over falsified",
+      "title": "Warning as festive season social media rants could get you f",
       "source": "IOL",
-      "reason": "The critic marked positive and accurate as false."
+      "reason": "The critic marked positive as false, which requires a DROP decision."
     },
     {
-      "title": "Five Christmas movies worth watching year after year",
+      "title": "South African star Masali Baduza takes centre stage in âBr",
       "source": "IOL",
-      "reason": "The story is not about South Africa."
+      "reason": "The critic marked 'accurate' as false due to issues in the material."
     },
     {
-      "title": "December spending, drinking and family pressure: A festive-s",
+      "title": "Luxury cars, appointments and state-funded aide: The controv",
       "source": "IOL",
-      "reason": "The content is not positive."
+      "reason": "The critic verdict is FAIL because the story is not positive."
     },
     {
-      "title": "Former Piketberg cop to spend Christmas behind bars as bail ",
+      "title": "Planning a festive road trip? Three safety mistakes that cou",
       "source": "IOL",
-      "reason": "The positive criterion is false."
+      "reason": "The critic marked 'positive' and 'accurate' as false, and DROP is required unless positive, about_sa, and accurate are a"
     },
     {
-      "title": "Two men, one girlfriend: Durban love triangle takes dramatic",
+      "title": "Ford Territory: Is this spacious SUV now better value for mo",
       "source": "IOL",
-      "reason": "Not positive."
-    },
-    {
-      "title": "Western Cape divorce figures reveal striking finding: Wives ",
-      "source": "IOL",
-      "reason": "The story is about divorce statistics, which is not genuinely a positive story or national progress."
+      "reason": "Missing critic evaluation data."
     }
   ],
   "feeds": [
