@@ -1,65 +1,56 @@
 {
-  "generated_at": "2026-12-26T16:20:55.505883+02:00",
+  "generated_at": "2026-12-27T16:44:57.550404+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Looking back at a historic night: Watching Durban City's historic triumph with my dad",
-      "summary": "Durban City FC made history by becoming the first team from KwaZulu-Natal to lift the Nedbank Cup. Sharing this momentous triumph with his dad allowed Myron Naicker to reflect on the power of sport to bridge generational divides.",
-      "angle": "This milestone victory showcases how football unites families and helps heal communities across the country.",
+      "title": "Can you still get a decent double cab bakkie for under R450,000? These are your options",
+      "summary": "South African motorists looking for value have several affordable double cab bakkie options priced around R400,000. Models like the JAC T8 and Mahindra Pik Up provide budget-conscious buyers with increased choice in the local market.",
+      "angle": "This is good news because affordable vehicle options give South African buyers greater choice and accessibility.",
       "source": "IOL",
-      "url": "https://iol.co.za/sport/opinion/2026-12-26-looking-back-at-a-historic-night-watching-durban-citys-historic-triumph-with-my-dad/",
-      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "title": "Bank slashes R181 000 loan debt to capital after ombud uncovers affordability failures",
-      "summary": "A banking ombud investigation has exposed flaws in a loan affordability assessment, prompting a bank to waive all future interest and reverse more than R34 000 in charges. This intervention helps a South African facing financial pressure by reducing their loan debt to capital.",
-      "angle": "This is a positive step forward for consumer protection and responsible lending practices in South Africa.",
-      "source": "IOL",
-      "url": "https://iol.co.za/mercury/news/2026-12-26-bank-slashes-r181-000-loan-debt-to-capital-after-ombud-uncovers-affordability-failures/",
-      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "title": "Wellington social worker is Western Cape's sole contender in Miss Universe SA Top 50",
-      "summary": "Wellington social worker Marene Matthee has proudly secured her place in the Miss Universe South Africa Top 50 as the Western Cape's sole representative. She plans to use this remarkable platform to champion children's rights and protect vulnerable children.",
-      "angle": "It is inspiring to see a dedicated social worker representing the Western Cape on a national stage to advocate for vulnerable children.",
-      "source": "IOL",
-      "url": "https://iol.co.za/capeargus/lifestyle/2026-12-26-wellington-social-worker-is-western-capes-sole-contender-in-miss-universe-sa-top-50/",
-      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
-    },
-    {
-      "title": "âShare the earth, celebrate our differencesâ: Raymond Perrierâs heartfelt Christmas farewell to Durban",
-      "summary": "Dr Raymond Perrier reflects on Durban's rich heritage and community spirit as he prepares to leave his role as director of the Denis Hurley Centre after twelve years. In his heartfelt Christmas message, he encourages residents to embrace diverse cultures and continue putting service to others first.",
-      "angle": "It highlights inspiring leadership and a message of unity that celebrates South Africa's diverse cultural and religious communities.",
-      "source": "IOL",
-      "url": "https://iol.co.za/sunday-tribune/opinion/2026-12-26-share-the-earth-celebrate-our-differences-raymond-perriers-heartfelt-christmas-farewell-to-durban/",
-      "published": "Sat, 26 Dec 2026 14:00:00 GMT"
+      "url": "https://iol.co.za/motoring/2026-12-27-can-you-still-get-a-decent-double-cab-bakkie-for-under-r450000-there-are-your-options/",
+      "published": "Sun, 27 Dec 2026 14:00:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Warning as festive season social media rants could get you f",
+      "title": "Durban businessman, co-accused back in court in January for ",
       "source": "IOL",
-      "reason": "The critic marked positive as false, which requires a DROP decision."
+      "reason": "The story is not positive, failing the requirement for SERVE."
     },
     {
-      "title": "South African star Masali Baduza takes centre stage in âBr",
+      "title": "Netflix battlefront: How the India-Pakistan rivalry turned s",
       "source": "IOL",
-      "reason": "The critic marked 'accurate' as false due to issues in the material."
+      "reason": "The critic's evaluation indicates that 'about_sa' and 'positive' are false, which fails the requirements for serving."
     },
     {
-      "title": "Luxury cars, appointments and state-funded aide: The controv",
+      "title": "Transnet breach raises alarm over security of SA's critical ",
       "source": "IOL",
-      "reason": "The critic verdict is FAIL because the story is not positive."
+      "reason": "The positive criterion is false."
     },
     {
-      "title": "Planning a festive road trip? Three safety mistakes that cou",
+      "title": "New SANParks rules: What safari operators and visitors need ",
       "source": "IOL",
-      "reason": "The critic marked 'positive' and 'accurate' as false, and DROP is required unless positive, about_sa, and accurate are a"
+      "reason": "The 'positive' criterion is false, which does not meet the requirement for serving."
     },
     {
-      "title": "Ford Territory: Is this spacious SUV now better value for mo",
+      "title": "The R55k ultimatum that exposed SA swimming: How corporate b",
       "source": "IOL",
-      "reason": "Missing critic evaluation data."
+      "reason": "The critic marked 'positive' as false, failing the requirement that positive, about_sa, and accurate must all be true."
+    },
+    {
+      "title": "More than 2,100 suspects arrested in Mpumalanga festive seas",
+      "source": "IOL",
+      "reason": "The critic marked positive as false, which triggers a DROP."
+    },
+    {
+      "title": "Mother sustains injuries while protecting children during ho",
+      "source": "IOL",
+      "reason": "The story is not positive as it involves a violent crime and home invasion."
+    },
+    {
+      "title": "Northern Cape police arrest 563 suspects in week-long festiv",
+      "source": "IOL",
+      "reason": "rejected"
     }
   ],
   "feeds": [
