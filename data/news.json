@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-27T16:44:57.550404+02:00",
+  "generated_at": "2026-12-28T20:00:51.799666+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Can you still get a decent double cab bakkie for under R450,000? These are your options",
-      "summary": "South African motorists looking for value have several affordable double cab bakkie options priced around R400,000. Models like the JAC T8 and Mahindra Pik Up provide budget-conscious buyers with increased choice in the local market.",
-      "angle": "This is good news because affordable vehicle options give South African buyers greater choice and accessibility.",
+      "title": "WSARâs youngest adventurer falls asleep in rescuerâs arms after family receives help on Table Mountain",
+      "summary": "Dedicated Wilderness Search and Rescue teams in the Western Cape came to the aid of an exhausted mother and her baby on Table Mountain during their Day of Goodwill patrol. The little one became the youngest person assisted by the teams this year and peacefully fell asleep in a rescuer's arms.",
+      "angle": "This heartwarming moment highlights the compassion and readiness of our rescue teams in supporting families across our national landmarks.",
       "source": "IOL",
-      "url": "https://iol.co.za/motoring/2026-12-27-can-you-still-get-a-decent-double-cab-bakkie-for-under-r450000-there-are-your-options/",
-      "published": "Sun, 27 Dec 2026 14:00:00 GMT"
+      "url": "https://iol.co.za/news/2026-12-28-wsars-youngest-adventurer-falls-asleep-in-rescuers-arms-after-family-receives-help-on-table-mountain/",
+      "published": "Mon, 28 Dec 2026 16:02:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Durban businessman, co-accused back in court in January for ",
+      "title": "Xinhua Commentary: U. S. attack on Cuba exposes naked imperi",
       "source": "IOL",
-      "reason": "The story is not positive, failing the requirement for SERVE."
+      "reason": "The critic marked positive and about_sa as false."
     },
     {
-      "title": "Netflix battlefront: How the India-Pakistan rivalry turned s",
+      "title": "World-class athletes, boardroom chaos: The year South Africa",
       "source": "IOL",
-      "reason": "The critic's evaluation indicates that 'about_sa' and 'positive' are false, which fails the requirements for serving."
+      "reason": "The story is about a governance crisis and boardroom chaos in South Africa sport, making it not genuinely positive."
     },
     {
-      "title": "Transnet breach raises alarm over security of SA's critical ",
+      "title": "From Durban to Australia: Author Bala Mudaly, 90, pens final",
+      "source": "IOL",
+      "reason": "rejected"
+    },
+    {
+      "title": "Waterfall baboons: WAPFSA raises fresh concerns over conditi",
+      "source": "IOL",
+      "reason": "The story is not positive according to the critic's assessment."
+    },
+    {
+      "title": "Final sign-offs under way for 2027 Tweede Nuwe Jaar parade a",
       "source": "IOL",
       "reason": "The positive criterion is false."
     },
     {
-      "title": "New SANParks rules: What safari operators and visitors need ",
+      "title": "Two KwaMashu families receive new homes under eThekwini proj",
       "source": "IOL",
-      "reason": "The 'positive' criterion is false, which does not meet the requirement for serving."
-    },
-    {
-      "title": "The R55k ultimatum that exposed SA swimming: How corporate b",
-      "source": "IOL",
-      "reason": "The critic marked 'positive' as false, failing the requirement that positive, about_sa, and accurate must all be true."
-    },
-    {
-      "title": "More than 2,100 suspects arrested in Mpumalanga festive seas",
-      "source": "IOL",
-      "reason": "The critic marked positive as false, which triggers a DROP."
-    },
-    {
-      "title": "Mother sustains injuries while protecting children during ho",
-      "source": "IOL",
-      "reason": "The story is not positive as it involves a violent crime and home invasion."
-    },
-    {
-      "title": "Northern Cape police arrest 563 suspects in week-long festiv",
-      "source": "IOL",
-      "reason": "rejected"
+      "reason": "The summary adds unverified editorializing with the word 'deserving'."
     }
   ],
   "feeds": [
