@@ -1,46 +1,97 @@
 {
-  "generated_at": "2026-12-28T20:00:51.799666+02:00",
-  "fallback": false,
+  "generated_at": "2026-12-30T17:22:24.212028+02:00",
+  "fallback": true,
   "stories": [
     {
-      "title": "WSARâs youngest adventurer falls asleep in rescuerâs arms after family receives help on Table Mountain",
-      "summary": "Dedicated Wilderness Search and Rescue teams in the Western Cape came to the aid of an exhausted mother and her baby on Table Mountain during their Day of Goodwill patrol. The little one became the youngest person assisted by the teams this year and peacefully fell asleep in a rescuer's arms.",
-      "angle": "This heartwarming moment highlights the compassion and readiness of our rescue teams in supporting families across our national landmarks.",
+      "title": "âWhy the double standards?â Diwali fireworks row erupts as New Year celebrations approach",
+      "summary": "âWhy the double standards?â Diwali fireworks row erupts as New Year celebrations approach https://iol.co.za/sunday-tribune/news/2026-12-30-why-the-double-standards-diwali-fireworks-row-erupts-as-new-year-celebrations-approach/ monishka.govender@iol.co.za (Monishka Govender) Supplied / SAPS Firew",
+      "angle": "",
       "source": "IOL",
-      "url": "https://iol.co.za/news/2026-12-28-wsars-youngest-adventurer-falls-asleep-in-rescuers-arms-after-family-receives-help-on-table-mountain/",
-      "published": "Mon, 28 Dec 2026 16:02:00 GMT"
+      "url": "https://iol.co.za/sunday-tribune/news/2026-12-30-why-the-double-standards-diwali-fireworks-row-erupts-as-new-year-celebrations-approach/",
+      "published": "Wed, 30 Dec 2026 15:14:00 GMT",
+      "raw": true
+    },
+    {
+      "title": "KZN mother jailed for 20 years after accepting R200 to facilitate daughter's rape",
+      "summary": "KZN mother jailed for 20 years after accepting R200 to facilitate daughter's rape https://iol.co.za/dailynews/news/2026-12-30-kzn-mother-jailed-for-20-years-after-accepting-r200-to-facilitate-daughters-rape/ wendy.dondolo@inl.co.za (Wendy Dondolo) File The Empangeni Regional Court sentenced the 54-y",
+      "angle": "",
+      "source": "IOL",
+      "url": "https://iol.co.za/dailynews/news/2026-12-30-kzn-mother-jailed-for-20-years-after-accepting-r200-to-facilitate-daughters-rape/",
+      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
+      "raw": true
+    },
+    {
+      "title": "WATCH: Sbahle Mpisane remembered as loving, vibrant woman at funeral",
+      "summary": "WATCH: Sbahle Mpisane remembered as loving, vibrant woman at funeral https://iol.co.za/mercury/news/2026-12-30-watch-sbahle-mpisane-remembered-as-loving-vibrant-woman-at-funeral/ Doctor Ngcobo Hundreds attended the funeral of the late Sbahle Mpisane at Malvern on Wednesday where she was remembered a",
+      "angle": "",
+      "source": "IOL",
+      "url": "https://iol.co.za/mercury/news/2026-12-30-watch-sbahle-mpisane-remembered-as-loving-vibrant-woman-at-funeral/",
+      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
+      "raw": true
+    },
+    {
+      "title": "CTMCA drops District Six Tweede Nuwe Jaar march as City cites directorâs criminal conviction",
+      "summary": "CTMCA drops District Six Tweede Nuwe Jaar march as City cites directorâs criminal conviction https://iol.co.za/capeargus/news/2026-12-30-ctmca-drops-district-six-tweede-nuwe-jaar-march-as-city-cites-directors-criminal-conviction/ Tracy-Lynn Ruiters The Cape Town Minstrel Carnival Association has c",
+      "angle": "",
+      "source": "IOL",
+      "url": "https://iol.co.za/capeargus/news/2026-12-30-ctmca-drops-district-six-tweede-nuwe-jaar-march-as-city-cites-directors-criminal-conviction/",
+      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
+      "raw": true
+    },
+    {
+      "title": "Arya Pharma medication recall: Patients urged to check their blood pressure tablets",
+      "summary": "Arya Pharma medication recall: Patients urged to check their blood pressure tablets https://iol.co.za/sunday-tribune/news/2026-12-30-arya-pharma-medication-recall-patients-urged-to-check-their-blood-pressure-tablets/ SAHPRA website SAHPRA has ordered an urgent recall of Arya Enalapril 5mg and 10mg a",
+      "angle": "",
+      "source": "IOL",
+      "url": "https://iol.co.za/sunday-tribune/news/2026-12-30-arya-pharma-medication-recall-patients-urged-to-check-their-blood-pressure-tablets/",
+      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
+      "raw": true
+    },
+    {
+      "title": "Tshwane metro police warn against illegal fireworks ahead of New Year celebrations",
+      "summary": "Tshwane metro police warn against illegal fireworks ahead of New Year celebrations https://iol.co.za/news/south-africa/2026-12-30-tshwane-metro-police-warn-against-illegal-fireworks-ahead-of-new-year-celebrations/ wendy.dondolo@inl.co.za (Wendy Dondolo) Archive The Tshwane Metro Police Department ha",
+      "angle": "",
+      "source": "IOL",
+      "url": "https://iol.co.za/news/south-africa/2026-12-30-tshwane-metro-police-warn-against-illegal-fireworks-ahead-of-new-year-celebrations/",
+      "published": "Wed, 30 Dec 2026 14:59:00 GMT",
+      "raw": true
     }
   ],
   "dropped": [
     {
-      "title": "Xinhua Commentary: U. S. attack on Cuba exposes naked imperi",
+      "title": "âWhy the double standards?â Diwali fireworks row erupts ",
       "source": "IOL",
-      "reason": "The critic marked positive and about_sa as false."
+      "reason": "Positive, about_sa, and accurate are not all true."
     },
     {
-      "title": "World-class athletes, boardroom chaos: The year South Africa",
+      "title": "KZN mother jailed for 20 years after accepting R200 to facil",
       "source": "IOL",
-      "reason": "The story is about a governance crisis and boardroom chaos in South Africa sport, making it not genuinely positive."
+      "reason": "The critic marked positive as false, which triggers a DROP according to the rules."
     },
     {
-      "title": "From Durban to Australia: Author Bala Mudaly, 90, pens final",
+      "title": "WATCH: Sbahle Mpisane remembered as loving, vibrant woman at",
+      "source": "IOL",
+      "reason": "The story fails the positive news standard."
+    },
+    {
+      "title": "CTMCA drops District Six Tweede Nuwe Jaar march as City cite",
+      "source": "IOL",
+      "reason": "This is a story about a cancelled march and a criminal conviction, which violates the positive news requirement."
+    },
+    {
+      "title": "Arya Pharma medication recall: Patients urged to check their",
+      "source": "IOL",
+      "reason": "The critic marked positive as false, which fails the requirement for all three conditions to be true."
+    },
+    {
+      "title": "Tshwane metro police warn against illegal fireworks ahead of",
+      "source": "IOL",
+      "reason": "This is a warning about illegal activities rather than a genuinely positive story or national progress."
+    },
+    {
+      "title": "Public urged to help find missing medically vulnerable Sandt",
       "source": "IOL",
       "reason": "rejected"
-    },
-    {
-      "title": "Waterfall baboons: WAPFSA raises fresh concerns over conditi",
-      "source": "IOL",
-      "reason": "The story is not positive according to the critic's assessment."
-    },
-    {
-      "title": "Final sign-offs under way for 2027 Tweede Nuwe Jaar parade a",
-      "source": "IOL",
-      "reason": "The positive criterion is false."
-    },
-    {
-      "title": "Two KwaMashu families receive new homes under eThekwini proj",
-      "source": "IOL",
-      "reason": "The summary adds unverified editorializing with the word 'deserving'."
     }
   ],
   "feeds": [
