@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:20:10.604249+02:00",
+  "generated_at": "2026-12-31T17:29:56.424590+02:00",
   "events": [],
   "dropped": [
     {
@@ -125,8 +125,26 @@
       "events_found": 0,
       "note": "",
       "http": 200,
-      "debug_links": [],
-      "debug_href_sample": []
+      "debug_links": [
+        "https://www.whatsonindurban.com/events/",
+        "https://www.whatsonindurban.com/events/?ical=1",
+        "https://www.whatsonindurban.com/wp-json/tribe/events/v1/",
+        "https://www.whatsonindurban.com/whats-on-durban/",
+        "https://www.whatsonindurban.com/events",
+        "https://www.whatsonindurban.com/submit-your-event/",
+        "https://www.whatsonindurban.com/events/list/",
+        "https://www.whatsonindurban.com/events/month/"
+      ],
+      "debug_href_sample": [
+        "https://gmpg.org/xfn/11",
+        "https://www.whatsonindurban.com/events/",
+        "https://www.whatsonindurban.com/events/?ical=1",
+        "https://www.whatsonindurban.com/wp-json/",
+        "https://www.whatsonindurban.com/wp-json/tribe/events/v1/",
+        "https://www.whatsonindurban.com/wp-content/uploads/2017/02/cropped-favicon-woi-32x32.png",
+        "https://www.whatsonindurban.com/wp-content/uploads/2017/02/cropped-favicon-woi-192x192.png",
+        "https://www.whatsonindurban.com/wp-content/uploads/2017/02/cropped-favicon-woi-180x180.png"
+      ]
     },
     {
       "name": "Webtickets festivals",

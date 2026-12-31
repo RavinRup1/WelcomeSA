@@ -1,97 +1,51 @@
 {
-  "generated_at": "2026-12-30T17:22:24.212028+02:00",
-  "fallback": true,
+  "generated_at": "2026-12-31T17:33:47.481653+02:00",
+  "fallback": false,
   "stories": [
     {
-      "title": "âWhy the double standards?â Diwali fireworks row erupts as New Year celebrations approach",
-      "summary": "âWhy the double standards?â Diwali fireworks row erupts as New Year celebrations approach https://iol.co.za/sunday-tribune/news/2026-12-30-why-the-double-standards-diwali-fireworks-row-erupts-as-new-year-celebrations-approach/ monishka.govender@iol.co.za (Monishka Govender) Supplied / SAPS Firew",
-      "angle": "",
+      "title": "Sizwe Dhlomo to usher Gagasi FM listeners into 2027 alongside Mr Magic and Selbeyonce",
+      "summary": "Sizwe Dhlomo is joining forces with Linda Mr Magic Sibiya and Selbeyonce Mkhize as a special guest presenter for Gagasi FM. The trio will host listeners on the Crossover Show to usher in the year 2027.",
+      "angle": "It brings beloved South African radio personalities together to celebrate the new year with listeners.",
       "source": "IOL",
-      "url": "https://iol.co.za/sunday-tribune/news/2026-12-30-why-the-double-standards-diwali-fireworks-row-erupts-as-new-year-celebrations-approach/",
-      "published": "Wed, 30 Dec 2026 15:14:00 GMT",
-      "raw": true
-    },
-    {
-      "title": "KZN mother jailed for 20 years after accepting R200 to facilitate daughter's rape",
-      "summary": "KZN mother jailed for 20 years after accepting R200 to facilitate daughter's rape https://iol.co.za/dailynews/news/2026-12-30-kzn-mother-jailed-for-20-years-after-accepting-r200-to-facilitate-daughters-rape/ wendy.dondolo@inl.co.za (Wendy Dondolo) File The Empangeni Regional Court sentenced the 54-y",
-      "angle": "",
-      "source": "IOL",
-      "url": "https://iol.co.za/dailynews/news/2026-12-30-kzn-mother-jailed-for-20-years-after-accepting-r200-to-facilitate-daughters-rape/",
-      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
-      "raw": true
-    },
-    {
-      "title": "WATCH: Sbahle Mpisane remembered as loving, vibrant woman at funeral",
-      "summary": "WATCH: Sbahle Mpisane remembered as loving, vibrant woman at funeral https://iol.co.za/mercury/news/2026-12-30-watch-sbahle-mpisane-remembered-as-loving-vibrant-woman-at-funeral/ Doctor Ngcobo Hundreds attended the funeral of the late Sbahle Mpisane at Malvern on Wednesday where she was remembered a",
-      "angle": "",
-      "source": "IOL",
-      "url": "https://iol.co.za/mercury/news/2026-12-30-watch-sbahle-mpisane-remembered-as-loving-vibrant-woman-at-funeral/",
-      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
-      "raw": true
-    },
-    {
-      "title": "CTMCA drops District Six Tweede Nuwe Jaar march as City cites directorâs criminal conviction",
-      "summary": "CTMCA drops District Six Tweede Nuwe Jaar march as City cites directorâs criminal conviction https://iol.co.za/capeargus/news/2026-12-30-ctmca-drops-district-six-tweede-nuwe-jaar-march-as-city-cites-directors-criminal-conviction/ Tracy-Lynn Ruiters The Cape Town Minstrel Carnival Association has c",
-      "angle": "",
-      "source": "IOL",
-      "url": "https://iol.co.za/capeargus/news/2026-12-30-ctmca-drops-district-six-tweede-nuwe-jaar-march-as-city-cites-directors-criminal-conviction/",
-      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
-      "raw": true
-    },
-    {
-      "title": "Arya Pharma medication recall: Patients urged to check their blood pressure tablets",
-      "summary": "Arya Pharma medication recall: Patients urged to check their blood pressure tablets https://iol.co.za/sunday-tribune/news/2026-12-30-arya-pharma-medication-recall-patients-urged-to-check-their-blood-pressure-tablets/ SAHPRA website SAHPRA has ordered an urgent recall of Arya Enalapril 5mg and 10mg a",
-      "angle": "",
-      "source": "IOL",
-      "url": "https://iol.co.za/sunday-tribune/news/2026-12-30-arya-pharma-medication-recall-patients-urged-to-check-their-blood-pressure-tablets/",
-      "published": "Wed, 30 Dec 2026 15:00:00 GMT",
-      "raw": true
-    },
-    {
-      "title": "Tshwane metro police warn against illegal fireworks ahead of New Year celebrations",
-      "summary": "Tshwane metro police warn against illegal fireworks ahead of New Year celebrations https://iol.co.za/news/south-africa/2026-12-30-tshwane-metro-police-warn-against-illegal-fireworks-ahead-of-new-year-celebrations/ wendy.dondolo@inl.co.za (Wendy Dondolo) Archive The Tshwane Metro Police Department ha",
-      "angle": "",
-      "source": "IOL",
-      "url": "https://iol.co.za/news/south-africa/2026-12-30-tshwane-metro-police-warn-against-illegal-fireworks-ahead-of-new-year-celebrations/",
-      "published": "Wed, 30 Dec 2026 14:59:00 GMT",
-      "raw": true
+      "url": "https://iol.co.za/entertainment/events/2026-12-31-sizwe-dhlomo-to-usher-gagasi-fm-listeners-into-2027-alongside-mr-magic-and-selbeyonce/",
+      "published": "Thu, 31 Dec 2026 15:13:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "âWhy the double standards?â Diwali fireworks row erupts ",
+      "title": "Life-threatening health risks: Patients warned over recalled",
       "source": "IOL",
-      "reason": "Positive, about_sa, and accurate are not all true."
+      "reason": "The story is not positive."
     },
     {
-      "title": "KZN mother jailed for 20 years after accepting R200 to facil",
+      "title": "Assaults and stabbings make up more than half of Western Cap",
       "source": "IOL",
-      "reason": "The critic marked positive as false, which triggers a DROP according to the rules."
+      "reason": "The story fails the positive criteria as it is about assaults and stabbings."
     },
     {
-      "title": "WATCH: Sbahle Mpisane remembered as loving, vibrant woman at",
+      "title": "Durban residents bring traffic to standstill in protest over",
       "source": "IOL",
-      "reason": "The story fails the positive news standard."
+      "reason": "positive is false, which violates the requirement for SERVE."
     },
     {
-      "title": "CTMCA drops District Six Tweede Nuwe Jaar march as City cite",
+      "title": "Fadiel Adamsâs turbulent 2026 - Parrot cruelty charges, Ma",
       "source": "IOL",
-      "reason": "This is a story about a cancelled march and a criminal conviction, which violates the positive news requirement."
+      "reason": "The positive criterion is false."
     },
     {
-      "title": "Arya Pharma medication recall: Patients urged to check their",
+      "title": "Three arrested as police uncover counterfeit vodka operation",
       "source": "IOL",
-      "reason": "The critic marked positive as false, which fails the requirement for all three conditions to be true."
+      "reason": "missing evaluation criteria for positive, about_sa, and accurate"
     },
     {
-      "title": "Tshwane metro police warn against illegal fireworks ahead of",
+      "title": "New Yearâs Eve booze spill sparks looting in Phoenix",
       "source": "IOL",
-      "reason": "This is a warning about illegal activities rather than a genuinely positive story or national progress."
+      "reason": "The article is not positive."
     },
     {
-      "title": "Public urged to help find missing medically vulnerable Sandt",
+      "title": "Two foreign nationals nabbed after alleged R3k bribe attempt",
       "source": "IOL",
-      "reason": "rejected"
+      "reason": "Missing critical evaluation criteria (about_sa and accurate cannot be verified as true without critique data)."
     }
   ],
   "feeds": [
