@@ -1,51 +1,41 @@
 {
-  "generated_at": "2026-12-31T17:33:47.481653+02:00",
+  "generated_at": "2027-01-01T17:58:54.868487+02:00",
   "fallback": false,
   "stories": [
     {
-      "title": "Sizwe Dhlomo to usher Gagasi FM listeners into 2027 alongside Mr Magic and Selbeyonce",
-      "summary": "Sizwe Dhlomo is joining forces with Linda Mr Magic Sibiya and Selbeyonce Mkhize as a special guest presenter for Gagasi FM. The trio will host listeners on the Crossover Show to usher in the year 2027.",
-      "angle": "It brings beloved South African radio personalities together to celebrate the new year with listeners.",
+      "title": "New Year's Day babies: This is how many newborns Western Cape, Gauteng and KZN welcomed in 2027",
+      "summary": "Public healthcare facilities across the Western Cape, Gauteng, and KwaZulu-Natal joyfully welcomed at least 282 newborns on New Year's Day. Families celebrated the arrival of these babies while health authorities provided guidance on childhood immunisation.",
+      "angle": "It highlights the joyous beginning of the year as hundreds of families across multiple provinces welcome new life.",
       "source": "IOL",
-      "url": "https://iol.co.za/entertainment/events/2026-12-31-sizwe-dhlomo-to-usher-gagasi-fm-listeners-into-2027-alongside-mr-magic-and-selbeyonce/",
-      "published": "Thu, 31 Dec 2026 15:13:00 GMT"
+      "url": "https://iol.co.za/news/south-africa/2027-01-01-new-years-day-babies-this-is-how-many-newborns-western-cape-gauteng-and-kzn-welcomed-in-2027/",
+      "published": "Fri, 01 Jan 2027 15:12:00 GMT"
     }
   ],
   "dropped": [
     {
-      "title": "Life-threatening health risks: Patients warned over recalled",
+      "title": "Tshwane police arrest over 300 suspects in New Yearâs Eve ",
       "source": "IOL",
-      "reason": "The story is not positive."
+      "reason": "The critic marked positive and accurate as false due to violation of rules against crime reporting."
     },
     {
-      "title": "Assaults and stabbings make up more than half of Western Cap",
+      "title": "Helicopter airlifts 25-year-old woman from Platteklip Gorge ",
       "source": "IOL",
-      "reason": "The story fails the positive criteria as it is about assaults and stabbings."
+      "reason": "Positive is false"
     },
     {
-      "title": "Durban residents bring traffic to standstill in protest over",
+      "title": "Tributes pour in for Queen Ntokozo kaMayisela and Prince Lun",
       "source": "IOL",
-      "reason": "positive is false, which violates the requirement for SERVE."
+      "reason": "The critic marked 'positive' as false, and DROP is required unless positive, about_sa, and accurate are all true."
     },
     {
-      "title": "Fadiel Adamsâs turbulent 2026 - Parrot cruelty charges, Ma",
+      "title": "Mother arrested after three children allegedly left alone fo",
       "source": "IOL",
-      "reason": "The positive criterion is false."
+      "reason": "The critic marked 'positive' as false, failing the requirement for SERVE."
     },
     {
-      "title": "Three arrested as police uncover counterfeit vodka operation",
+      "title": "âWe just want justiceâ: Shallcross family still grieving",
       "source": "IOL",
-      "reason": "missing evaluation criteria for positive, about_sa, and accurate"
-    },
-    {
-      "title": "New Yearâs Eve booze spill sparks looting in Phoenix",
-      "source": "IOL",
-      "reason": "The article is not positive."
-    },
-    {
-      "title": "Two foreign nationals nabbed after alleged R3k bribe attempt",
-      "source": "IOL",
-      "reason": "Missing critical evaluation criteria (about_sa and accurate cannot be verified as true without critique data)."
+      "reason": "The critic marked positive as false, which fails the requirement for serving."
     }
   ],
   "feeds": [
